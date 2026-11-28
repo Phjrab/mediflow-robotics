@@ -1,5 +1,7 @@
 # MediFlow / SO-ARM101 최신 상태
 
+[9~16주차 두 사람 발표 자료](docs/weekly/current/WEEKS_09_16.md) · 2026-11-28 기준.
+
 ## 최신 상태 — 2026-11-19
 
 SmolVLA 실행 코드와 작업 이력을 공개했습니다. 배포, 홈 판정, 통신 처리, 집기 영상, raw 모드 검증의 상세 결과는 [현재 상태](docs/smolvla/CURRENT_STATUS.md)와 [누적 작업 일지](docs/smolvla/WORK_LOG.md)에서 확인할 수 있습니다.

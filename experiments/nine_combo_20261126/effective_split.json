@@ -1,0 +1,4102 @@
+{
+  "seed": 101,
+  "starting_weight_sha256": "b84b15c70ee711ce3ec5780e8498073852f28c43ccc6a726e9196761d05a7654",
+  "episodes": [
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 0,
+      "merged_A_id": 0,
+      "frames": 551,
+      "fold": "train",
+      "id": 0
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 2,
+      "merged_A_id": 1,
+      "frames": 364,
+      "fold": "train",
+      "id": 1
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 3,
+      "merged_A_id": 2,
+      "frames": 400,
+      "fold": "train",
+      "id": 2
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 4,
+      "merged_A_id": 3,
+      "frames": 505,
+      "fold": "eval",
+      "id": 3
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 5,
+      "merged_A_id": 4,
+      "frames": 444,
+      "fold": "train",
+      "id": 4
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 6,
+      "merged_A_id": 5,
+      "frames": 506,
+      "fold": "train",
+      "id": 5
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 7,
+      "merged_A_id": 6,
+      "frames": 364,
+      "fold": "train",
+      "id": 6
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 8,
+      "merged_A_id": 7,
+      "frames": 446,
+      "fold": "train",
+      "id": 7
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_201029",
+      "source_id": 9,
+      "merged_A_id": 8,
+      "frames": 363,
+      "fold": "train",
+      "id": 8
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 0,
+      "merged_A_id": 9,
+      "frames": 397,
+      "fold": "train",
+      "id": 9
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 1,
+      "merged_A_id": 10,
+      "frames": 608,
+      "fold": "train",
+      "id": 10
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 2,
+      "merged_A_id": 11,
+      "frames": 470,
+      "fold": "train",
+      "id": 11
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 3,
+      "merged_A_id": 12,
+      "frames": 450,
+      "fold": "eval",
+      "id": 12
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 4,
+      "merged_A_id": 13,
+      "frames": 564,
+      "fold": "train",
+      "id": 13
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 5,
+      "merged_A_id": 14,
+      "frames": 490,
+      "fold": "train",
+      "id": 14
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 6,
+      "merged_A_id": 15,
+      "frames": 551,
+      "fold": "train",
+      "id": 15
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 7,
+      "merged_A_id": 16,
+      "frames": 453,
+      "fold": "train",
+      "id": 16
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 8,
+      "merged_A_id": 17,
+      "frames": 434,
+      "fold": "train",
+      "id": 17
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 9,
+      "merged_A_id": 18,
+      "frames": 352,
+      "fold": "train",
+      "id": 18
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 10,
+      "merged_A_id": 19,
+      "frames": 496,
+      "fold": "train",
+      "id": 19
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 11,
+      "merged_A_id": 20,
+      "frames": 497,
+      "fold": "train",
+      "id": 20
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 12,
+      "merged_A_id": 21,
+      "frames": 366,
+      "fold": "train",
+      "id": 21
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 13,
+      "merged_A_id": 22,
+      "frames": 511,
+      "fold": "eval",
+      "id": 22
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 14,
+      "merged_A_id": 23,
+      "frames": 586,
+      "fold": "train",
+      "id": 23
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 15,
+      "merged_A_id": 24,
+      "frames": 345,
+      "fold": "train",
+      "id": 24
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 16,
+      "merged_A_id": 25,
+      "frames": 525,
+      "fold": "train",
+      "id": 25
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 17,
+      "merged_A_id": 26,
+      "frames": 429,
+      "fold": "train",
+      "id": 26
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 18,
+      "merged_A_id": 27,
+      "frames": 268,
+      "fold": "train",
+      "id": 27
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 19,
+      "merged_A_id": 28,
+      "frames": 345,
+      "fold": "train",
+      "id": 28
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 20,
+      "merged_A_id": 29,
+      "frames": 457,
+      "fold": "eval",
+      "id": 29
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 21,
+      "merged_A_id": 30,
+      "frames": 510,
+      "fold": "train",
+      "id": 30
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 22,
+      "merged_A_id": 31,
+      "frames": 520,
+      "fold": "train",
+      "id": 31
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 23,
+      "merged_A_id": 32,
+      "frames": 443,
+      "fold": "eval",
+      "id": 32
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 24,
+      "merged_A_id": 33,
+      "frames": 536,
+      "fold": "train",
+      "id": 33
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 25,
+      "merged_A_id": 34,
+      "frames": 502,
+      "fold": "eval",
+      "id": 34
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 26,
+      "merged_A_id": 35,
+      "frames": 556,
+      "fold": "train",
+      "id": 35
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 27,
+      "merged_A_id": 36,
+      "frames": 414,
+      "fold": "train",
+      "id": 36
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 28,
+      "merged_A_id": 37,
+      "frames": 557,
+      "fold": "eval",
+      "id": 37
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 29,
+      "merged_A_id": 38,
+      "frames": 478,
+      "fold": "train",
+      "id": 38
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 30,
+      "merged_A_id": 39,
+      "frames": 592,
+      "fold": "train",
+      "id": 39
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 31,
+      "merged_A_id": 40,
+      "frames": 522,
+      "fold": "train",
+      "id": 40
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 32,
+      "merged_A_id": 41,
+      "frames": 640,
+      "fold": "train",
+      "id": 41
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 33,
+      "merged_A_id": 42,
+      "frames": 538,
+      "fold": "train",
+      "id": 42
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 34,
+      "merged_A_id": 43,
+      "frames": 482,
+      "fold": "train",
+      "id": 43
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 36,
+      "merged_A_id": 44,
+      "frames": 500,
+      "fold": "train",
+      "id": 44
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 37,
+      "merged_A_id": 45,
+      "frames": 480,
+      "fold": "train",
+      "id": 45
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 38,
+      "merged_A_id": 46,
+      "frames": 490,
+      "fold": "train",
+      "id": 46
+    },
+    {
+      "medicine": "A",
+      "color": "red",
+      "source": "a_to_red_20261102_210433",
+      "source_id": 39,
+      "merged_A_id": 47,
+      "frames": 455,
+      "fold": "train",
+      "id": 47
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 0,
+      "merged_A_id": 48,
+      "frames": 624,
+      "fold": "train",
+      "id": 48
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 1,
+      "merged_A_id": 49,
+      "frames": 588,
+      "fold": "train",
+      "id": 49
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 2,
+      "merged_A_id": 50,
+      "frames": 664,
+      "fold": "train",
+      "id": 50
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 3,
+      "merged_A_id": 51,
+      "frames": 504,
+      "fold": "train",
+      "id": 51
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 4,
+      "merged_A_id": 52,
+      "frames": 502,
+      "fold": "train",
+      "id": 52
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 5,
+      "merged_A_id": 53,
+      "frames": 456,
+      "fold": "train",
+      "id": 53
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 6,
+      "merged_A_id": 54,
+      "frames": 528,
+      "fold": "train",
+      "id": 54
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 7,
+      "merged_A_id": 55,
+      "frames": 592,
+      "fold": "train",
+      "id": 55
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 8,
+      "merged_A_id": 56,
+      "frames": 519,
+      "fold": "train",
+      "id": 56
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_green_20261102_201804",
+      "source_id": 9,
+      "merged_A_id": 57,
+      "frames": 533,
+      "fold": "train",
+      "id": 57
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 0,
+      "merged_A_id": 58,
+      "frames": 516,
+      "fold": "train",
+      "id": 58
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 1,
+      "merged_A_id": 59,
+      "frames": 513,
+      "fold": "train",
+      "id": 59
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 2,
+      "merged_A_id": 60,
+      "frames": 424,
+      "fold": "train",
+      "id": 60
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 3,
+      "merged_A_id": 61,
+      "frames": 487,
+      "fold": "eval",
+      "id": 61
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 5,
+      "merged_A_id": 62,
+      "frames": 403,
+      "fold": "eval",
+      "id": 62
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 6,
+      "merged_A_id": 63,
+      "frames": 568,
+      "fold": "train",
+      "id": 63
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 7,
+      "merged_A_id": 64,
+      "frames": 568,
+      "fold": "train",
+      "id": 64
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 8,
+      "merged_A_id": 65,
+      "frames": 408,
+      "fold": "train",
+      "id": 65
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 9,
+      "merged_A_id": 66,
+      "frames": 499,
+      "fold": "eval",
+      "id": 66
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 10,
+      "merged_A_id": 67,
+      "frames": 417,
+      "fold": "train",
+      "id": 67
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 11,
+      "merged_A_id": 68,
+      "frames": 355,
+      "fold": "train",
+      "id": 68
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 12,
+      "merged_A_id": 69,
+      "frames": 613,
+      "fold": "eval",
+      "id": 69
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 13,
+      "merged_A_id": 70,
+      "frames": 504,
+      "fold": "train",
+      "id": 70
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 14,
+      "merged_A_id": 71,
+      "frames": 506,
+      "fold": "train",
+      "id": 71
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 15,
+      "merged_A_id": 72,
+      "frames": 383,
+      "fold": "train",
+      "id": 72
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 16,
+      "merged_A_id": 73,
+      "frames": 383,
+      "fold": "train",
+      "id": 73
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 17,
+      "merged_A_id": 74,
+      "frames": 553,
+      "fold": "train",
+      "id": 74
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 18,
+      "merged_A_id": 75,
+      "frames": 372,
+      "fold": "train",
+      "id": 75
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 19,
+      "merged_A_id": 76,
+      "frames": 657,
+      "fold": "train",
+      "id": 76
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 22,
+      "merged_A_id": 77,
+      "frames": 479,
+      "fold": "train",
+      "id": 77
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 23,
+      "merged_A_id": 78,
+      "frames": 383,
+      "fold": "train",
+      "id": 78
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 24,
+      "merged_A_id": 79,
+      "frames": 432,
+      "fold": "eval",
+      "id": 79
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 25,
+      "merged_A_id": 80,
+      "frames": 376,
+      "fold": "train",
+      "id": 80
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 26,
+      "merged_A_id": 81,
+      "frames": 604,
+      "fold": "train",
+      "id": 81
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 27,
+      "merged_A_id": 82,
+      "frames": 395,
+      "fold": "train",
+      "id": 82
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 29,
+      "merged_A_id": 83,
+      "frames": 467,
+      "fold": "train",
+      "id": 83
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 30,
+      "merged_A_id": 84,
+      "frames": 440,
+      "fold": "train",
+      "id": 84
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 31,
+      "merged_A_id": 85,
+      "frames": 491,
+      "fold": "train",
+      "id": 85
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 32,
+      "merged_A_id": 86,
+      "frames": 385,
+      "fold": "eval",
+      "id": 86
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 33,
+      "merged_A_id": 87,
+      "frames": 412,
+      "fold": "train",
+      "id": 87
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 34,
+      "merged_A_id": 88,
+      "frames": 503,
+      "fold": "train",
+      "id": 88
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 35,
+      "merged_A_id": 89,
+      "frames": 475,
+      "fold": "train",
+      "id": 89
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 36,
+      "merged_A_id": 90,
+      "frames": 46,
+      "fold": "train",
+      "id": 90
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 38,
+      "merged_A_id": 91,
+      "frames": 405,
+      "fold": "train",
+      "id": 91
+    },
+    {
+      "medicine": "A",
+      "color": "green",
+      "source": "a_to_blue_20261102_212958",
+      "source_id": 39,
+      "merged_A_id": 92,
+      "frames": 435,
+      "fold": "eval",
+      "id": 92
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 1,
+      "merged_A_id": 93,
+      "frames": 438,
+      "fold": "train",
+      "id": 93
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 2,
+      "merged_A_id": 94,
+      "frames": 440,
+      "fold": "train",
+      "id": 94
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 5,
+      "merged_A_id": 95,
+      "frames": 482,
+      "fold": "train",
+      "id": 95
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 6,
+      "merged_A_id": 96,
+      "frames": 563,
+      "fold": "train",
+      "id": 96
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 7,
+      "merged_A_id": 97,
+      "frames": 430,
+      "fold": "eval",
+      "id": 97
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 8,
+      "merged_A_id": 98,
+      "frames": 468,
+      "fold": "eval",
+      "id": 98
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 10,
+      "merged_A_id": 99,
+      "frames": 472,
+      "fold": "train",
+      "id": 99
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 11,
+      "merged_A_id": 100,
+      "frames": 474,
+      "fold": "train",
+      "id": 100
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 12,
+      "merged_A_id": 101,
+      "frames": 489,
+      "fold": "train",
+      "id": 101
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 13,
+      "merged_A_id": 102,
+      "frames": 591,
+      "fold": "train",
+      "id": 102
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 14,
+      "merged_A_id": 103,
+      "frames": 452,
+      "fold": "eval",
+      "id": 103
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 15,
+      "merged_A_id": 104,
+      "frames": 445,
+      "fold": "train",
+      "id": 104
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 16,
+      "merged_A_id": 105,
+      "frames": 548,
+      "fold": "eval",
+      "id": 105
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 17,
+      "merged_A_id": 106,
+      "frames": 377,
+      "fold": "train",
+      "id": 106
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 18,
+      "merged_A_id": 107,
+      "frames": 405,
+      "fold": "train",
+      "id": 107
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 19,
+      "merged_A_id": 108,
+      "frames": 360,
+      "fold": "train",
+      "id": 108
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 21,
+      "merged_A_id": 109,
+      "frames": 423,
+      "fold": "eval",
+      "id": 109
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 22,
+      "merged_A_id": 110,
+      "frames": 437,
+      "fold": "train",
+      "id": 110
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 23,
+      "merged_A_id": 111,
+      "frames": 495,
+      "fold": "train",
+      "id": 111
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 24,
+      "merged_A_id": 112,
+      "frames": 395,
+      "fold": "train",
+      "id": 112
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 25,
+      "merged_A_id": 113,
+      "frames": 342,
+      "fold": "train",
+      "id": 113
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 26,
+      "merged_A_id": 114,
+      "frames": 383,
+      "fold": "train",
+      "id": 114
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 27,
+      "merged_A_id": 115,
+      "frames": 493,
+      "fold": "train",
+      "id": 115
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 28,
+      "merged_A_id": 116,
+      "frames": 443,
+      "fold": "train",
+      "id": 116
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 29,
+      "merged_A_id": 117,
+      "frames": 514,
+      "fold": "train",
+      "id": 117
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 30,
+      "merged_A_id": 118,
+      "frames": 413,
+      "fold": "train",
+      "id": 118
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 31,
+      "merged_A_id": 119,
+      "frames": 428,
+      "fold": "train",
+      "id": 119
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 32,
+      "merged_A_id": 120,
+      "frames": 409,
+      "fold": "train",
+      "id": 120
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 33,
+      "merged_A_id": 121,
+      "frames": 474,
+      "fold": "eval",
+      "id": 121
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 35,
+      "merged_A_id": 122,
+      "frames": 364,
+      "fold": "train",
+      "id": 122
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 36,
+      "merged_A_id": 123,
+      "frames": 355,
+      "fold": "train",
+      "id": 123
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 37,
+      "merged_A_id": 124,
+      "frames": 512,
+      "fold": "train",
+      "id": 124
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 38,
+      "merged_A_id": 125,
+      "frames": 457,
+      "fold": "train",
+      "id": 125
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 39,
+      "merged_A_id": 126,
+      "frames": 554,
+      "fold": "train",
+      "id": 126
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193835",
+      "source_id": 40,
+      "merged_A_id": 127,
+      "frames": 464,
+      "fold": "train",
+      "id": 127
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 0,
+      "merged_A_id": 128,
+      "frames": 433,
+      "fold": "train",
+      "id": 128
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 1,
+      "merged_A_id": 129,
+      "frames": 389,
+      "fold": "train",
+      "id": 129
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 2,
+      "merged_A_id": 130,
+      "frames": 358,
+      "fold": "train",
+      "id": 130
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 3,
+      "merged_A_id": 131,
+      "frames": 430,
+      "fold": "train",
+      "id": 131
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 4,
+      "merged_A_id": 132,
+      "frames": 397,
+      "fold": "train",
+      "id": 132
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 5,
+      "merged_A_id": 133,
+      "frames": 492,
+      "fold": "train",
+      "id": 133
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 6,
+      "merged_A_id": 134,
+      "frames": 393,
+      "fold": "train",
+      "id": 134
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 7,
+      "merged_A_id": 135,
+      "frames": 383,
+      "fold": "train",
+      "id": 135
+    },
+    {
+      "medicine": "A",
+      "color": "blue",
+      "source": "a_to_blue_20261103_193353",
+      "source_id": 8,
+      "merged_A_id": 136,
+      "frames": 368,
+      "fold": "eval",
+      "id": 136
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 0,
+      "frames": 450,
+      "fold": "train",
+      "id": 137
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 3,
+      "frames": 391,
+      "fold": "train",
+      "id": 138
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 4,
+      "frames": 314,
+      "fold": "train",
+      "id": 139
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 6,
+      "frames": 291,
+      "fold": "train",
+      "id": 140
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 7,
+      "frames": 343,
+      "fold": "train",
+      "id": 141
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 8,
+      "frames": 322,
+      "fold": "train",
+      "id": 142
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_test_20261125_174643",
+      "source_id": 9,
+      "frames": 328,
+      "fold": "train",
+      "id": 143
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 0,
+      "frames": 439,
+      "fold": "train",
+      "id": 144
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 1,
+      "frames": 425,
+      "fold": "eval",
+      "id": 145
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 2,
+      "frames": 390,
+      "fold": "train",
+      "id": 146
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 3,
+      "frames": 301,
+      "fold": "train",
+      "id": 147
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 4,
+      "frames": 419,
+      "fold": "train",
+      "id": 148
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 5,
+      "frames": 352,
+      "fold": "train",
+      "id": 149
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 6,
+      "frames": 369,
+      "fold": "train",
+      "id": 150
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 7,
+      "frames": 380,
+      "fold": "train",
+      "id": 151
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 8,
+      "frames": 419,
+      "fold": "eval",
+      "id": 152
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 11,
+      "frames": 444,
+      "fold": "train",
+      "id": 153
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 12,
+      "frames": 466,
+      "fold": "train",
+      "id": 154
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 13,
+      "frames": 510,
+      "fold": "train",
+      "id": 155,
+      "original_frames": 511,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 14,
+      "frames": 566,
+      "fold": "train",
+      "id": 156
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 15,
+      "frames": 485,
+      "fold": "eval",
+      "id": 157,
+      "original_frames": 486,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 16,
+      "frames": 486,
+      "fold": "train",
+      "id": 158
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 18,
+      "frames": 451,
+      "fold": "train",
+      "id": 159
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 19,
+      "frames": 463,
+      "fold": "eval",
+      "id": 160
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 20,
+      "frames": 419,
+      "fold": "train",
+      "id": 161,
+      "original_frames": 420,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 21,
+      "frames": 750,
+      "fold": "train",
+      "id": 162
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_20261125_203506",
+      "source_id": 22,
+      "frames": 486,
+      "fold": "train",
+      "id": 163
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 0,
+      "frames": 408,
+      "fold": "train",
+      "id": 164
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 1,
+      "frames": 380,
+      "fold": "train",
+      "id": 165
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 2,
+      "frames": 448,
+      "fold": "train",
+      "id": 166
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 3,
+      "frames": 444,
+      "fold": "eval",
+      "id": 167
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 5,
+      "frames": 369,
+      "fold": "train",
+      "id": 168
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 6,
+      "frames": 373,
+      "fold": "train",
+      "id": 169
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 7,
+      "frames": 335,
+      "fold": "train",
+      "id": 170
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 8,
+      "frames": 449,
+      "fold": "train",
+      "id": 171
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 9,
+      "frames": 414,
+      "fold": "train",
+      "id": 172,
+      "original_frames": 415,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 10,
+      "frames": 390,
+      "fold": "train",
+      "id": 173
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 11,
+      "frames": 338,
+      "fold": "train",
+      "id": 174
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 12,
+      "frames": 460,
+      "fold": "train",
+      "id": 175
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 13,
+      "frames": 474,
+      "fold": "eval",
+      "id": 176
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 14,
+      "frames": 430,
+      "fold": "train",
+      "id": 177
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 15,
+      "frames": 522,
+      "fold": "train",
+      "id": 178
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 17,
+      "frames": 386,
+      "fold": "train",
+      "id": 179
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 18,
+      "frames": 374,
+      "fold": "train",
+      "id": 180
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 19,
+      "frames": 386,
+      "fold": "train",
+      "id": 181
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 20,
+      "frames": 453,
+      "fold": "train",
+      "id": 182
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 21,
+      "frames": 523,
+      "fold": "train",
+      "id": 183,
+      "original_frames": 524,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "_medicine_B_red_part2_20261126_151337",
+      "source_id": 22,
+      "frames": 484,
+      "fold": "train",
+      "id": 184
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_part3_20261126_153400",
+      "source_id": 0,
+      "frames": 448,
+      "fold": "train",
+      "id": 185,
+      "original_frames": 449,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "red",
+      "source": "medicine_B_red_part3_20261126_153400",
+      "source_id": 1,
+      "frames": 488,
+      "fold": "eval",
+      "id": 186
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 0,
+      "frames": 499,
+      "fold": "train",
+      "id": 187
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 1,
+      "frames": 391,
+      "fold": "train",
+      "id": 188
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 2,
+      "frames": 439,
+      "fold": "train",
+      "id": 189
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 3,
+      "frames": 402,
+      "fold": "train",
+      "id": 190
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 4,
+      "frames": 388,
+      "fold": "train",
+      "id": 191,
+      "original_frames": 389,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 5,
+      "frames": 425,
+      "fold": "train",
+      "id": 192
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 6,
+      "frames": 389,
+      "fold": "train",
+      "id": 193
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 7,
+      "frames": 405,
+      "fold": "train",
+      "id": 194
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 8,
+      "frames": 456,
+      "fold": "train",
+      "id": 195
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 9,
+      "frames": 418,
+      "fold": "train",
+      "id": 196
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 10,
+      "frames": 375,
+      "fold": "train",
+      "id": 197
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 11,
+      "frames": 434,
+      "fold": "train",
+      "id": 198
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 12,
+      "frames": 447,
+      "fold": "train",
+      "id": 199
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 13,
+      "frames": 502,
+      "fold": "eval",
+      "id": 200,
+      "original_frames": 503,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 14,
+      "frames": 413,
+      "fold": "eval",
+      "id": 201
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 15,
+      "frames": 422,
+      "fold": "train",
+      "id": 202
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 16,
+      "frames": 400,
+      "fold": "train",
+      "id": 203
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 17,
+      "frames": 446,
+      "fold": "train",
+      "id": 204
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 18,
+      "frames": 416,
+      "fold": "eval",
+      "id": 205,
+      "original_frames": 417,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 19,
+      "frames": 478,
+      "fold": "train",
+      "id": 206
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 20,
+      "frames": 588,
+      "fold": "train",
+      "id": 207
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 21,
+      "frames": 536,
+      "fold": "train",
+      "id": 208
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 23,
+      "frames": 559,
+      "fold": "train",
+      "id": 209
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 24,
+      "frames": 533,
+      "fold": "train",
+      "id": 210
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 25,
+      "frames": 632,
+      "fold": "train",
+      "id": 211
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 26,
+      "frames": 510,
+      "fold": "train",
+      "id": 212
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 27,
+      "frames": 460,
+      "fold": "train",
+      "id": 213
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 28,
+      "frames": 472,
+      "fold": "train",
+      "id": 214
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 29,
+      "frames": 547,
+      "fold": "train",
+      "id": 215
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 30,
+      "frames": 499,
+      "fold": "train",
+      "id": 216
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 31,
+      "frames": 487,
+      "fold": "train",
+      "id": 217
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 32,
+      "frames": 495,
+      "fold": "eval",
+      "id": 218
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 33,
+      "frames": 564,
+      "fold": "eval",
+      "id": 219
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 34,
+      "frames": 473,
+      "fold": "train",
+      "id": 220
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 35,
+      "frames": 508,
+      "fold": "train",
+      "id": 221
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 36,
+      "frames": 533,
+      "fold": "train",
+      "id": 222
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 37,
+      "frames": 455,
+      "fold": "train",
+      "id": 223
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 38,
+      "frames": 423,
+      "fold": "train",
+      "id": 224
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 39,
+      "frames": 467,
+      "fold": "eval",
+      "id": 225,
+      "original_frames": 468,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 40,
+      "frames": 359,
+      "fold": "train",
+      "id": 226
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 41,
+      "frames": 406,
+      "fold": "train",
+      "id": 227
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 42,
+      "frames": 359,
+      "fold": "train",
+      "id": 228
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 43,
+      "frames": 392,
+      "fold": "train",
+      "id": 229
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 44,
+      "frames": 369,
+      "fold": "train",
+      "id": 230
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 45,
+      "frames": 373,
+      "fold": "eval",
+      "id": 231
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 46,
+      "frames": 320,
+      "fold": "train",
+      "id": 232
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 47,
+      "frames": 371,
+      "fold": "train",
+      "id": 233
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 48,
+      "frames": 329,
+      "fold": "train",
+      "id": 234
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 49,
+      "frames": 370,
+      "fold": "train",
+      "id": 235
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 50,
+      "frames": 350,
+      "fold": "train",
+      "id": 236
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 51,
+      "frames": 310,
+      "fold": "train",
+      "id": 237
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 52,
+      "frames": 384,
+      "fold": "train",
+      "id": 238
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 53,
+      "frames": 362,
+      "fold": "train",
+      "id": 239
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 54,
+      "frames": 386,
+      "fold": "train",
+      "id": 240
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 55,
+      "frames": 395,
+      "fold": "train",
+      "id": 241
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 56,
+      "frames": 320,
+      "fold": "train",
+      "id": 242
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 57,
+      "frames": 355,
+      "fold": "train",
+      "id": 243
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 58,
+      "frames": 336,
+      "fold": "train",
+      "id": 244
+    },
+    {
+      "medicine": "B",
+      "color": "green",
+      "source": "medicine_B_green_20261126_155346",
+      "source_id": 59,
+      "frames": 387,
+      "fold": "train",
+      "id": 245
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_20261126_171638",
+      "source_id": 0,
+      "frames": 561,
+      "fold": "train",
+      "id": 246,
+      "original_frames": 562,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_20261126_171638",
+      "source_id": 1,
+      "frames": 414,
+      "fold": "train",
+      "id": 247
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_20261126_171638",
+      "source_id": 2,
+      "frames": 358,
+      "fold": "train",
+      "id": 248
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_20261126_171638",
+      "source_id": 3,
+      "frames": 473,
+      "fold": "train",
+      "id": 249
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_20261126_171638",
+      "source_id": 4,
+      "frames": 405,
+      "fold": "eval",
+      "id": 250,
+      "original_frames": 406,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 0,
+      "frames": 453,
+      "fold": "train",
+      "id": 251
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 1,
+      "frames": 440,
+      "fold": "train",
+      "id": 252
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 2,
+      "frames": 499,
+      "fold": "train",
+      "id": 253
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 3,
+      "frames": 387,
+      "fold": "train",
+      "id": 254
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 4,
+      "frames": 494,
+      "fold": "train",
+      "id": 255
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 5,
+      "frames": 415,
+      "fold": "eval",
+      "id": 256
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 7,
+      "frames": 448,
+      "fold": "train",
+      "id": 257
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 8,
+      "frames": 362,
+      "fold": "eval",
+      "id": 258
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 9,
+      "frames": 476,
+      "fold": "eval",
+      "id": 259
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 10,
+      "frames": 542,
+      "fold": "train",
+      "id": 260
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 11,
+      "frames": 382,
+      "fold": "train",
+      "id": 261
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 12,
+      "frames": 458,
+      "fold": "eval",
+      "id": 262
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 13,
+      "frames": 553,
+      "fold": "train",
+      "id": 263
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 14,
+      "frames": 553,
+      "fold": "train",
+      "id": 264
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 15,
+      "frames": 496,
+      "fold": "train",
+      "id": 265
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 16,
+      "frames": 429,
+      "fold": "train",
+      "id": 266
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 17,
+      "frames": 574,
+      "fold": "eval",
+      "id": 267,
+      "original_frames": 575,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 18,
+      "frames": 488,
+      "fold": "train",
+      "id": 268
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 19,
+      "frames": 553,
+      "fold": "train",
+      "id": 269
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 20,
+      "frames": 554,
+      "fold": "train",
+      "id": 270
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 21,
+      "frames": 599,
+      "fold": "train",
+      "id": 271
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 22,
+      "frames": 483,
+      "fold": "train",
+      "id": 272
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 23,
+      "frames": 486,
+      "fold": "train",
+      "id": 273
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 24,
+      "frames": 502,
+      "fold": "eval",
+      "id": 274
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 25,
+      "frames": 529,
+      "fold": "train",
+      "id": 275
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 26,
+      "frames": 447,
+      "fold": "train",
+      "id": 276
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 27,
+      "frames": 244,
+      "fold": "train",
+      "id": 277
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 29,
+      "frames": 324,
+      "fold": "train",
+      "id": 278
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 30,
+      "frames": 417,
+      "fold": "train",
+      "id": 279
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 31,
+      "frames": 355,
+      "fold": "train",
+      "id": 280
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 32,
+      "frames": 359,
+      "fold": "train",
+      "id": 281
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 33,
+      "frames": 379,
+      "fold": "train",
+      "id": 282
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 34,
+      "frames": 402,
+      "fold": "train",
+      "id": 283
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 35,
+      "frames": 347,
+      "fold": "train",
+      "id": 284
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 36,
+      "frames": 380,
+      "fold": "train",
+      "id": 285
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 38,
+      "frames": 380,
+      "fold": "train",
+      "id": 286
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 39,
+      "frames": 368,
+      "fold": "train",
+      "id": 287
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 40,
+      "frames": 449,
+      "fold": "train",
+      "id": 288
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 41,
+      "frames": 472,
+      "fold": "train",
+      "id": 289
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 42,
+      "frames": 351,
+      "fold": "train",
+      "id": 290
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 43,
+      "frames": 363,
+      "fold": "train",
+      "id": 291
+    },
+    {
+      "medicine": "B",
+      "color": "blue",
+      "source": "medicine_B_blue_part2_20261126_172006",
+      "source_id": 44,
+      "frames": 335,
+      "fold": "train",
+      "id": 292
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 0,
+      "frames": 478,
+      "fold": "train",
+      "id": 293
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 1,
+      "frames": 286,
+      "fold": "train",
+      "id": 294
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 2,
+      "frames": 283,
+      "fold": "train",
+      "id": 295
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 3,
+      "frames": 304,
+      "fold": "train",
+      "id": 296
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 4,
+      "frames": 370,
+      "fold": "train",
+      "id": 297
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 5,
+      "frames": 384,
+      "fold": "eval",
+      "id": 298
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 6,
+      "frames": 377,
+      "fold": "train",
+      "id": 299,
+      "original_frames": 378,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 7,
+      "frames": 326,
+      "fold": "train",
+      "id": 300
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 8,
+      "frames": 321,
+      "fold": "train",
+      "id": 301
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 9,
+      "frames": 329,
+      "fold": "train",
+      "id": 302,
+      "original_frames": 330,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 10,
+      "frames": 365,
+      "fold": "train",
+      "id": 303
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 11,
+      "frames": 338,
+      "fold": "train",
+      "id": 304
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 12,
+      "frames": 324,
+      "fold": "eval",
+      "id": 305
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 13,
+      "frames": 396,
+      "fold": "train",
+      "id": 306
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 14,
+      "frames": 330,
+      "fold": "train",
+      "id": 307
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 15,
+      "frames": 345,
+      "fold": "train",
+      "id": 308,
+      "original_frames": 346,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 16,
+      "frames": 402,
+      "fold": "train",
+      "id": 309
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 17,
+      "frames": 337,
+      "fold": "train",
+      "id": 310
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 18,
+      "frames": 400,
+      "fold": "train",
+      "id": 311
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 19,
+      "frames": 433,
+      "fold": "train",
+      "id": 312
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 20,
+      "frames": 392,
+      "fold": "eval",
+      "id": 313
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 21,
+      "frames": 398,
+      "fold": "train",
+      "id": 314
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 22,
+      "frames": 348,
+      "fold": "train",
+      "id": 315
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 23,
+      "frames": 358,
+      "fold": "eval",
+      "id": 316
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 24,
+      "frames": 354,
+      "fold": "train",
+      "id": 317
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 25,
+      "frames": 372,
+      "fold": "train",
+      "id": 318
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 26,
+      "frames": 347,
+      "fold": "train",
+      "id": 319
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 27,
+      "frames": 306,
+      "fold": "train",
+      "id": 320
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 28,
+      "frames": 337,
+      "fold": "eval",
+      "id": 321
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 29,
+      "frames": 353,
+      "fold": "train",
+      "id": 322
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 30,
+      "frames": 315,
+      "fold": "eval",
+      "id": 323
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 31,
+      "frames": 289,
+      "fold": "train",
+      "id": 324
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 32,
+      "frames": 325,
+      "fold": "train",
+      "id": 325
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 33,
+      "frames": 366,
+      "fold": "train",
+      "id": 326
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 34,
+      "frames": 387,
+      "fold": "eval",
+      "id": 327
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 35,
+      "frames": 414,
+      "fold": "train",
+      "id": 328
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 36,
+      "frames": 490,
+      "fold": "train",
+      "id": 329
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 37,
+      "frames": 462,
+      "fold": "train",
+      "id": 330
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 38,
+      "frames": 436,
+      "fold": "train",
+      "id": 331
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 39,
+      "frames": 344,
+      "fold": "train",
+      "id": 332
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 40,
+      "frames": 414,
+      "fold": "train",
+      "id": 333
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 41,
+      "frames": 329,
+      "fold": "train",
+      "id": 334
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 42,
+      "frames": 367,
+      "fold": "train",
+      "id": 335
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 43,
+      "frames": 374,
+      "fold": "train",
+      "id": 336
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 44,
+      "frames": 412,
+      "fold": "train",
+      "id": 337
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 46,
+      "frames": 351,
+      "fold": "train",
+      "id": 338
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 48,
+      "frames": 366,
+      "fold": "train",
+      "id": 339
+    },
+    {
+      "medicine": "C",
+      "color": "red",
+      "source": "medicine_C_red_20261126_192337",
+      "source_id": 49,
+      "frames": 332,
+      "fold": "train",
+      "id": 340
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 0,
+      "frames": 365,
+      "fold": "train",
+      "id": 341
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 1,
+      "frames": 433,
+      "fold": "train",
+      "id": 342,
+      "original_frames": 434,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 2,
+      "frames": 407,
+      "fold": "train",
+      "id": 343
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 3,
+      "frames": 326,
+      "fold": "train",
+      "id": 344
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 4,
+      "frames": 420,
+      "fold": "eval",
+      "id": 345
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 5,
+      "frames": 468,
+      "fold": "train",
+      "id": 346,
+      "original_frames": 469,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 6,
+      "frames": 354,
+      "fold": "train",
+      "id": 347
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 7,
+      "frames": 458,
+      "fold": "train",
+      "id": 348
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 8,
+      "frames": 484,
+      "fold": "train",
+      "id": 349
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 9,
+      "frames": 462,
+      "fold": "train",
+      "id": 350
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 10,
+      "frames": 345,
+      "fold": "train",
+      "id": 351
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 11,
+      "frames": 417,
+      "fold": "train",
+      "id": 352
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 12,
+      "frames": 436,
+      "fold": "train",
+      "id": 353,
+      "original_frames": 437,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 13,
+      "frames": 347,
+      "fold": "eval",
+      "id": 354,
+      "original_frames": 348,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 14,
+      "frames": 443,
+      "fold": "train",
+      "id": 355,
+      "original_frames": 444,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 15,
+      "frames": 397,
+      "fold": "eval",
+      "id": 356
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 16,
+      "frames": 314,
+      "fold": "train",
+      "id": 357
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 17,
+      "frames": 436,
+      "fold": "train",
+      "id": 358
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 18,
+      "frames": 382,
+      "fold": "train",
+      "id": 359
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 19,
+      "frames": 287,
+      "fold": "train",
+      "id": 360
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 20,
+      "frames": 342,
+      "fold": "train",
+      "id": 361,
+      "original_frames": 343,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 22,
+      "frames": 387,
+      "fold": "train",
+      "id": 362
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 23,
+      "frames": 369,
+      "fold": "train",
+      "id": 363
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 24,
+      "frames": 364,
+      "fold": "train",
+      "id": 364
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 25,
+      "frames": 358,
+      "fold": "train",
+      "id": 365
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 26,
+      "frames": 366,
+      "fold": "eval",
+      "id": 366
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 27,
+      "frames": 331,
+      "fold": "train",
+      "id": 367
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 28,
+      "frames": 379,
+      "fold": "eval",
+      "id": 368
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 31,
+      "frames": 388,
+      "fold": "train",
+      "id": 369,
+      "original_frames": 389,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 32,
+      "frames": 378,
+      "fold": "train",
+      "id": 370
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 33,
+      "frames": 374,
+      "fold": "train",
+      "id": 371
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 34,
+      "frames": 318,
+      "fold": "train",
+      "id": 372
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 35,
+      "frames": 364,
+      "fold": "train",
+      "id": 373
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 36,
+      "frames": 370,
+      "fold": "train",
+      "id": 374
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 37,
+      "frames": 332,
+      "fold": "train",
+      "id": 375
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 39,
+      "frames": 313,
+      "fold": "train",
+      "id": 376
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 40,
+      "frames": 362,
+      "fold": "train",
+      "id": 377
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 41,
+      "frames": 321,
+      "fold": "train",
+      "id": 378
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 42,
+      "frames": 355,
+      "fold": "train",
+      "id": 379,
+      "original_frames": 356,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 45,
+      "frames": 288,
+      "fold": "train",
+      "id": 380
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 46,
+      "frames": 345,
+      "fold": "eval",
+      "id": 381
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 47,
+      "frames": 362,
+      "fold": "train",
+      "id": 382
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 48,
+      "frames": 311,
+      "fold": "eval",
+      "id": 383
+    },
+    {
+      "medicine": "C",
+      "color": "green",
+      "source": "medicine_C_green_20261126_195212",
+      "source_id": 49,
+      "frames": 283,
+      "fold": "train",
+      "id": 384
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 0,
+      "frames": 508,
+      "fold": "train",
+      "id": 385
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 1,
+      "frames": 424,
+      "fold": "train",
+      "id": 386
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 2,
+      "frames": 405,
+      "fold": "train",
+      "id": 387
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 3,
+      "frames": 425,
+      "fold": "train",
+      "id": 388
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 4,
+      "frames": 452,
+      "fold": "train",
+      "id": 389
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 5,
+      "frames": 547,
+      "fold": "train",
+      "id": 390,
+      "original_frames": 548,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 6,
+      "frames": 403,
+      "fold": "train",
+      "id": 391,
+      "original_frames": 404,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 7,
+      "frames": 456,
+      "fold": "eval",
+      "id": 392
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 8,
+      "frames": 474,
+      "fold": "train",
+      "id": 393
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 9,
+      "frames": 444,
+      "fold": "train",
+      "id": 394
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 10,
+      "frames": 452,
+      "fold": "train",
+      "id": 395
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 11,
+      "frames": 460,
+      "fold": "train",
+      "id": 396
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 12,
+      "frames": 514,
+      "fold": "train",
+      "id": 397,
+      "original_frames": 515,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 13,
+      "frames": 420,
+      "fold": "eval",
+      "id": 398,
+      "original_frames": 421,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 14,
+      "frames": 415,
+      "fold": "train",
+      "id": 399
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 15,
+      "frames": 495,
+      "fold": "train",
+      "id": 400
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 16,
+      "frames": 426,
+      "fold": "train",
+      "id": 401
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 17,
+      "frames": 442,
+      "fold": "train",
+      "id": 402
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 18,
+      "frames": 457,
+      "fold": "train",
+      "id": 403
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 19,
+      "frames": 428,
+      "fold": "eval",
+      "id": 404
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 20,
+      "frames": 468,
+      "fold": "train",
+      "id": 405
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 21,
+      "frames": 487,
+      "fold": "eval",
+      "id": 406
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 22,
+      "frames": 633,
+      "fold": "train",
+      "id": 407
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 23,
+      "frames": 447,
+      "fold": "train",
+      "id": 408
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 24,
+      "frames": 446,
+      "fold": "train",
+      "id": 409
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 25,
+      "frames": 438,
+      "fold": "train",
+      "id": 410
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 26,
+      "frames": 437,
+      "fold": "train",
+      "id": 411
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 27,
+      "frames": 464,
+      "fold": "train",
+      "id": 412
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 28,
+      "frames": 470,
+      "fold": "train",
+      "id": 413,
+      "original_frames": 471,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 29,
+      "frames": 432,
+      "fold": "eval",
+      "id": 414
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 30,
+      "frames": 455,
+      "fold": "train",
+      "id": 415
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 31,
+      "frames": 513,
+      "fold": "train",
+      "id": 416
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 32,
+      "frames": 465,
+      "fold": "train",
+      "id": 417
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 33,
+      "frames": 459,
+      "fold": "train",
+      "id": 418
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 34,
+      "frames": 441,
+      "fold": "train",
+      "id": 419
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 35,
+      "frames": 505,
+      "fold": "train",
+      "id": 420
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 36,
+      "frames": 442,
+      "fold": "train",
+      "id": 421
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 37,
+      "frames": 552,
+      "fold": "train",
+      "id": 422
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 38,
+      "frames": 452,
+      "fold": "train",
+      "id": 423
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 39,
+      "frames": 476,
+      "fold": "eval",
+      "id": 424
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 40,
+      "frames": 500,
+      "fold": "train",
+      "id": 425
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 41,
+      "frames": 584,
+      "fold": "eval",
+      "id": 426
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 42,
+      "frames": 534,
+      "fold": "train",
+      "id": 427
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 43,
+      "frames": 452,
+      "fold": "train",
+      "id": 428
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 44,
+      "frames": 496,
+      "fold": "train",
+      "id": 429
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 45,
+      "frames": 605,
+      "fold": "train",
+      "id": 430
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 46,
+      "frames": 443,
+      "fold": "train",
+      "id": 431,
+      "original_frames": 444,
+      "trimmed_tail_frames": 1
+    },
+    {
+      "medicine": "C",
+      "color": "blue",
+      "source": "medicine_C_blue_20261126_202832",
+      "source_id": 48,
+      "frames": 457,
+      "fold": "train",
+      "id": 432,
+      "original_frames": 458,
+      "trimmed_tail_frames": 1
+    }
+  ]
+}

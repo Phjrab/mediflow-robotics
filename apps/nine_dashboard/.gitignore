@@ -1,0 +1,12 @@
+transfer/
+models/
+jobs/
+__pycache__/
+*.verified.json
+current
+check.json
+*.lock
+dependency.log
+
+
+site.local.json

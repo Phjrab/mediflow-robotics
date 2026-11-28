@@ -1,0 +1,270 @@
+{
+  "model_sha256": "6d7162b9151ef90e84c4edd9f18acd0ff1bed9ebde79e3f1e5f8f4d8959ffe00",
+  "mode": "legacy",
+  "speed": 0.5,
+  "motor": "simulated",
+  "cameras": "live",
+  "results": [
+    {
+      "case": "A_red",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2915,
+      "elapsed_s": 60.01703186496161,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 131.84,
+      "confirmed_task": "Put medicine bottle A into the red basket",
+      "completed_chunks": 43,
+      "control_hz": 48.5879179984368,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.17809269297868013
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18009399995207787
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.20009853201918304
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "A_green",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2911,
+      "elapsed_s": 60.0137485609157,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 128.14,
+      "confirmed_task": "Put medicine bottle A into the green basket",
+      "completed_chunks": 43,
+      "control_hz": 48.508601962519386,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.19357792101800442
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18073753803037107
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.17125808901619166
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "A_blue",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2914,
+      "elapsed_s": 60.02054503397085,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 127.58,
+      "confirmed_task": "Put medicine bottle A into the blue basket",
+      "completed_chunks": 43,
+      "control_hz": 48.56135353681302,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.19385652104392648
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18149724090471864
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.1946498560719192
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "B_red",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2914,
+      "elapsed_s": 60.00766379805282,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 127.51,
+      "confirmed_task": "Put medicine bottle B into the red basket",
+      "completed_chunks": 43,
+      "control_hz": 48.57036065147163,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.1928126550046727
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.1939329809974879
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.19742372503969818
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "B_green",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2918,
+      "elapsed_s": 60.01161301601678,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 128.16,
+      "confirmed_task": "Put medicine bottle B into the green basket",
+      "completed_chunks": 43,
+      "control_hz": 48.63048830982872,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.19057487696409225
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.20399974402971566
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.20059207803569734
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "B_blue",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2910,
+      "elapsed_s": 60.014347922988236,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 127.91,
+      "confirmed_task": "Put medicine bottle B into the blue basket",
+      "completed_chunks": 43,
+      "control_hz": 48.49934870497772,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.20898764405865222
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.19133077503647655
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.18215399305336177
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "C_red",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2919,
+      "elapsed_s": 60.00957011105493,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 127.82,
+      "confirmed_task": "Put medicine bottle C into the red basket",
+      "completed_chunks": 43,
+      "control_hz": 48.65219689532693,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.17764959193300456
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18902915995568037
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.19441986409947276
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "C_green",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2913,
+      "elapsed_s": 60.00089286605362,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 128.0,
+      "confirmed_task": "Put medicine bottle C into the green basket",
+      "completed_chunks": 43,
+      "control_hz": 48.544388494209755,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.19244330492801964
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.1951325429836288
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.1750801580492407
+        }
+      },
+      "cleanup": []
+    },
+    {
+      "case": "C_blue",
+      "protocol_ok": true,
+      "chunk_wait_s": 0,
+      "steps": 2907,
+      "elapsed_s": 60.01751062704716,
+      "reason": null,
+      "motor_writes": 0,
+      "wall_s": 128.25,
+      "confirmed_task": "Put medicine bottle C into the blue basket",
+      "completed_chunks": 43,
+      "control_hz": 48.441187154726215,
+      "model_chunks": 40,
+      "camera_metrics": {
+        "end_effector": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18953956896439195
+        },
+        "ceiling_vertical": {
+          "read_failures": 0,
+          "max_frame_gap_s": 0.18511261197272688
+        },
+        "ceiling_oblique": {
+          "read_failures": 3,
+          "max_frame_gap_s": 0.19758235209155828
+        }
+      },
+      "cleanup": []
+    }
+  ]
+}
