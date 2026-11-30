@@ -1,0 +1,42 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MediFlow · 텔레옵 녹화</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f3;color:#17392f;font:16px/1.5 "Malgun Gothic",system-ui,sans-serif}header{background:#153d32;color:white;padding:14px max(16px,calc((100vw - 1140px)/2));display:flex;align-items:center;justify-content:space-between}header a{color:#fff}main{max-width:1180px;margin:auto;padding:24px 18px}h1{font-size:28px;margin:0}h2{font-size:18px;margin:0 0 8px}button,a{font:inherit}button{border:0;border-radius:9px;padding:12px 22px;font-weight:bold;cursor:pointer}button:disabled{opacity:.38;cursor:default}#start{background:#ae332e;color:white}#stop{background:#20362e;color:white}.panel{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}p{margin:6px 0 14px}#state{font-weight:bold;font-variant-numeric:tabular-nums}.cams{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 24px}figure{margin:0;position:relative;aspect-ratio:4/3;background:#20312c;border-radius:10px;overflow:hidden;display:grid;place-items:center;color:#cad7cf}figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}img:not([src]){display:none}figcaption{position:absolute;bottom:8px;left:8px;padding:2px 7px;background:#152f27db;color:white;border-radius:4px}section{background:white;border-radius:12px;padding:18px;border:1px solid #d7e1da}#clips article{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 0;border-top:1px solid #d7e1da}#clips a{color:#075b44;margin-right:14px}#issue{color:#922d25;white-space:pre-line}time{font-variant-numeric:tabular-nums}small{color:#53685f} @media(max-width:660px){.cams{gap:4px}.cams figcaption{font-size:11px;bottom:2px;left:2px}main{padding:15px 10px}.panel button{padding:10px 14px}}
+</style></head><body><header><b>MediFlow</b><a id="lelab" target="_blank" rel="noopener">LeLab 텔레옵 열기 ↗</a></header><main>
+<div class="panel"><div><h1>텔레옵 영상 녹화</h1><p id="state" role="status">연결 중</p></div><div><button id="start" disabled>● 녹화</button> <button id="stop" disabled>■ 녹화 중지</button></div></div>
+<p id="issue" role="alert"></p><div class="cams" id="cams"></div>
+<section><h2>저장된 영상</h2><small>녹화를 중지하면 카메라별 MP4를 내려받을 수 있습니다.</small><div id="clips"></div></section></main>
+<script>
+const $=id=>document.getElementById(id),names={wrist:'손목',vertical:'천장 수직',oblique:'천장 사선'};
+$('lelab').href=location.protocol+'//'+location.hostname+':8022/teleoperation';
+for(const [k,label] of Object.entries(names)){
+ const fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+ fig.append('영상 대기');img.id=k;img.alt=label;cap.textContent=label;fig.append(img,cap);$('cams').append(fig);
+}
+let historyKey='',shot='',posting=false,commandError='',lastId='';
+function library(rows){
+ const key=JSON.stringify(rows);if(key===historyKey)return;historyKey=key;$('clips').replaceChildren();
+ for(const s of rows){
+  const row=document.createElement('article'),title=document.createElement('b'),links=document.createElement('div');
+  const d=s.id.split('_');title.textContent=d[0].slice(4,6)+'/'+d[0].slice(6)+' '+d[1].match(/../g).join(':')+' · '+s.phase+' · '+Math.round(s.seconds)+'초';row.append(title,links);
+  for(const k of Object.keys(names)){if(!s.files.includes(k))continue;const a=document.createElement('a');a.href='/video/'+s.id+'/'+k+'.mp4';a.textContent=names[k]+' ↓';links.append(a)}
+  $('clips').append(row);
+ }
+ if(!rows.length)$('clips').textContent='아직 저장된 영상이 없습니다.';
+}
+async function refresh(){
+ const response=await fetch('/state',{cache:'no-store'});if(!response.ok)throw Error('상태 조회 실패');const data=await response.json(),s=data.session;
+ const busy=s&&['준비 중','녹화 중','저장 중'].includes(s.phase);
+ $('state').textContent=(s?.phase||'녹화 대기')+(s?.seconds?' · '+Math.floor(s.seconds)+'초':'');
+ $('issue').textContent=commandError||(s?.errors||[]).join('\n');$('start').disabled=posting||!!busy;$('stop').disabled=posting||!busy||s.phase==='저장 중';
+ if(s?.id!==lastId){lastId=s?.id;for(const k in names)$(k).removeAttribute('src')}
+ const key=s?.id+JSON.stringify(s?.frames);if(s&&key!==shot){shot=key;for(const k in names)if(s.frames[k])$(k).src='/preview/'+k+'?n='+s.frames[k]+'&id='+s.id}
+ library(data.history);
+}
+async function action(type){
+ if(posting)return;posting=true;commandError='';$('start').disabled=$('stop').disabled=true;
+ try{const r=await fetch('/'+type,{method:'POST',headers:{'X-Recorder-Token':'__TOKEN__'}});if(!r.ok)throw Error((await r.json()).error||'요청 실패')}
+ catch(e){commandError=e.message}finally{posting=false}
+}
+$('start').onclick=()=>action('start');$('stop').onclick=()=>action('stop');
+(async function loop(){try{await refresh()}catch(e){$('state').textContent='연결 끊김';$('start').disabled=$('stop').disabled=true}setTimeout(loop,600)})();
+</script></body></html>

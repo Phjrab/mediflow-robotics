@@ -1,0 +1,53 @@
+[
+  {
+    "run": "20261127_152859",
+    "speed": 0.5,
+    "seconds": 57.49604189302772,
+    "steps": 2538,
+    "chunks": 38,
+    "boundaries": 37,
+    "gaps_over_100ms": 1,
+    "feedback_gaps_over_100ms": 1,
+    "flags": null
+  },
+  {
+    "run": "20261120_165034",
+    "speed": 0.4,
+    "seconds": 154.94678145000944,
+    "steps": 6834,
+    "chunks": 70,
+    "boundaries": 69,
+    "gaps_over_100ms": 0,
+    "feedback_gaps_over_100ms": 0,
+    "flags": {
+      "run_label": "VLA",
+      "assist_grasp": false,
+      "vel_limit": null,
+      "close_median": [],
+      "limit_per_s": [],
+      "reject_stale_home": true,
+      "precollect": true,
+      "smooth_reversals": true
+    }
+  },
+  {
+    "run": "20261120_164554",
+    "speed": 0.4,
+    "seconds": 120.55165186701925,
+    "steps": 5300,
+    "chunks": 55,
+    "boundaries": 54,
+    "gaps_over_100ms": 0,
+    "feedback_gaps_over_100ms": 0,
+    "flags": {
+      "run_label": "VLA",
+      "assist_grasp": false,
+      "vel_limit": null,
+      "close_median": [],
+      "limit_per_s": [],
+      "reject_stale_home": true,
+      "precollect": true,
+      "smooth_reversals": true
+    }
+  }
+]

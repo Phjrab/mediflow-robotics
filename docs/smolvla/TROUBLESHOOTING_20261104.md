@@ -26,7 +26,7 @@
 |RealSense미인식/초록영상/프레임읽기경고|연결/포맷/변환/점유원인을각시점구분.전체근본원인은단일원인으로확정못함|기존LeLab YUYV처리패치와서비스재시작,후속점유해소/V4L2명시|최종v4 dry-run에서연결·계산완료보고.모든촬영조건에서경고가재발하지않는다고보증하지않음|
 |Astra에서파랑이초록으로보임|브리지뒤픽셀형식/OpenCV/카메라자체등원인은미확인|YUY2→BGR시도와서비스복구후rollback.사용자결정으로추가조사중단,학습·실행동일경로유지|**색상근본원인미해결**.3색구분성공이나무해함으로해석하지않음|
 |Astra BGR패치첫실행CalledProcessError|브리지inactive였고패치없음이라는사용자출력|브리지복구후적용,이후사용자가rollback|패치적용/서비스active만으로색정상판정하지않음|
-|v2에서약251초대기,FFmpeg timeout|실행기OpenCV backend가ANY라장치경로를FFmpeg로선택|**Codex코드수정:**V4L2=200명시,버스/카메라별시작·완료출력추가(v3)|후속v3에서세카메라연결완료보고|
+|v2에서약251초대기,FFmpeg timeout|실행기OpenCV backend가ANY라장치경로를FFmpeg로선택|**카메라 초기화 수정** V4L2=200명시,버스/카메라별시작·완료출력추가(v3)|후속v3에서세카메라연결완료보고|
 |Astra inactive,RealSense가다른python프로세스에점유됨|카메라미리보기용medicine-yolo-preview.service가활성이었음|운영자가해당서비스중지후Astra브리지시작|LeLab inactive/브리지active 상태에서v4 dry-run통과보고|
 |fuser Permission denied인데실행계속|일반사용자검사로일부프로세스FD조회불가,기존래퍼가불완전검사를비점유로취급|관리자읽기전용fuser로확인,최신준비래퍼는오류/점유모두중단|비점유는순간관찰.실행중다른제어기를켜면안되며완전한단일경로증명아님|
 
@@ -34,8 +34,8 @@
 
 |문제/증상|확인한 원인 또는 원인 범위|조치|현재 판정|
 |---|---|---|---|
-|버스연결전보정검사|**Codex코드오류:**is_calibrated가실제모터레지스터를읽는데연결전에호출|handshake없는버스연결후보정검사,불일치시토크해제없이닫기(v2)|모의검사추가.후속운영자실행에서버스/보정읽기완료|
-|토크6개OFF여서dry-run이거부됨|**Codex코드오류:**live조건을dry-run에도적용|토크ON/위치모드조건을live에만적용(v4).dry-run은읽기/계산만|운영자v4 dry-run통과,torque6개0/목표전송0유지|
+|버스연결전보정검사|**실행기 오류** is_calibrated가실제모터레지스터를읽는데연결전에호출|handshake없는버스연결후보정검사,불일치시토크해제없이닫기(v2)|모의검사추가.후속운영자실행에서버스/보정읽기완료|
+|토크6개OFF여서dry-run이거부됨|**실행기 오류** live조건을dry-run에도적용|토크ON/위치모드조건을live에만적용(v4).dry-run은읽기/계산만|운영자v4 dry-run통과,torque6개0/목표전송0유지|
 |카메라 데이터 키와 모델 키 불일치 / 이중 rename 위험|원본은 end_effector/ceiling_vertical/ceiling_oblique, 모델은 camera1/2/3|체크포인트에 저장된 전처리 매핑을 그대로 1회 적용|파일 근거로 매핑 확인. 물리 배치도 일치해야 함|
 |max_relative_target2도만설정하면속도도안전하다고오해|2도×30Hz=60도/초의목표변화가능|추가step cap0.5도,상한20도/초,설정초과거부와연속전송방지|실제추종속도/충돌안전인증은아님|
 |connect()/disconnect()가 토크를 변경할 수 있음|SO101Follower.connect는 보정/설정 중 토크 순환, 기본 disconnect는 토크 OFF|설정 경로를 우회한 버스 읽기, disable_torque_on_disconnect=False와 명시적 close(False)|실제 전원 상실/통신 실패/토크 무튐을 해결한 것은 아님|

@@ -1,0 +1,128 @@
+[
+  {
+    "run": "20261127_152859",
+    "axis": "Shoulder pan",
+    "windows": 12,
+    "period_ms": 387.5,
+    "half_amplitude": 0.2994943861657424
+  },
+  {
+    "run": "20261127_152859",
+    "axis": "Shoulder lift",
+    "windows": 21,
+    "period_ms": 325.0,
+    "half_amplitude": 0.7131324012044881
+  },
+  {
+    "run": "20261127_152859",
+    "axis": "Elbow",
+    "windows": 19,
+    "period_ms": 375.0,
+    "half_amplitude": 0.6525137416062725
+  },
+  {
+    "run": "20261127_152859",
+    "axis": "Wrist flex",
+    "windows": 15,
+    "period_ms": 350.0,
+    "half_amplitude": 0.5096379386140355
+  },
+  {
+    "run": "20261127_152859",
+    "axis": "Wrist roll",
+    "windows": 4,
+    "period_ms": 387.5,
+    "half_amplitude": 0.28286271080325515
+  },
+  {
+    "run": "20261127_152859",
+    "axis": "Gripper",
+    "windows": 18,
+    "period_ms": 350.0,
+    "half_amplitude": 0.7132854495739371
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Shoulder pan",
+    "windows": 1,
+    "period_ms": 175.0,
+    "half_amplitude": 0.18990282734568548
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Shoulder lift",
+    "windows": 3,
+    "period_ms": 400.0,
+    "half_amplitude": 0.3239707502226183
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Elbow",
+    "windows": 7,
+    "period_ms": 375.0,
+    "half_amplitude": 0.5297036151920496
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Wrist flex",
+    "windows": 8,
+    "period_ms": 381.25,
+    "half_amplitude": 0.45749049714686474
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Wrist roll",
+    "windows": 1,
+    "period_ms": 375.0,
+    "half_amplitude": 0.3006985166262153
+  },
+  {
+    "run": "20261120_165034",
+    "axis": "Gripper",
+    "windows": 0,
+    "period_ms": null,
+    "half_amplitude": null
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Shoulder pan",
+    "windows": 0,
+    "period_ms": null,
+    "half_amplitude": null
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Shoulder lift",
+    "windows": 1,
+    "period_ms": 425.0,
+    "half_amplitude": 0.26556024418859825
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Elbow",
+    "windows": 7,
+    "period_ms": 400.0,
+    "half_amplitude": 0.3733607344109886
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Wrist flex",
+    "windows": 2,
+    "period_ms": 368.75,
+    "half_amplitude": 0.5001526906170044
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Wrist roll",
+    "windows": 1,
+    "period_ms": 425.0,
+    "half_amplitude": 0.24272472964421282
+  },
+  {
+    "run": "20261120_164554",
+    "axis": "Gripper",
+    "windows": 0,
+    "period_ms": null,
+    "half_amplitude": null
+  }
+]

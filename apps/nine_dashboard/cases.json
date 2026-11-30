@@ -1,0 +1,92 @@
+{
+  "A_red": {
+    "task": "Put medicine bottle A into the red basket",
+    "speed": 0.4,
+    "train": 41,
+    "time": 0.162,
+    "pose": 1.32,
+    "det": "7/7",
+    "sha": "4b79af2e9c5aedf8f18cf9cce5f9a2820156310edda951783481a8e5140822fe",
+    "name": "A_red/020000"
+  },
+  "A_green": {
+    "task": "Put medicine bottle A into the green basket",
+    "speed": 0.4,
+    "train": 38,
+    "time": 0.233,
+    "pose": 1.42,
+    "det": "7/7",
+    "sha": "18788b0a2335e0b82d504f696d83fe64053626f1bf50c915bcd07511ed5b6d37",
+    "name": "A_green/020000"
+  },
+  "A_blue": {
+    "task": "Put medicine bottle A into the blue basket",
+    "speed": 0.4,
+    "train": 137,
+    "time": 0.8523809523809522,
+    "pose": 1.0202796476227896,
+    "det": "7/7",
+    "sha": "b84b15c70ee711ce3ec5780e8498073852f28c43ccc6a726e9196761d05a7654",
+    "name": "운영 SmolVLA · b84b15c7"
+  },
+  "B_red": {
+    "task": "Put medicine bottle B into the red basket",
+    "speed": 0.4,
+    "train": 20,
+    "time": 1.589,
+    "pose": 7.59,
+    "det": "6/7",
+    "sha": "aa486db996c94bd72b1809e708233659f2573c9bc53c91fb3f07e971a2773774",
+    "name": "B_red/020000"
+  },
+  "B_green": {
+    "task": "Put medicine bottle B into the green basket",
+    "speed": 0.4,
+    "train": 52,
+    "time": 0.338,
+    "pose": 1.49,
+    "det": "7/7",
+    "sha": "724c9222c4cf76ff77d837471719f302eac0fc7e0e089c0a0232a3af4b72c455",
+    "name": "B_green/020000"
+  },
+  "B_blue": {
+    "task": "Put medicine bottle B into the blue basket",
+    "speed": 0.4,
+    "train": 40,
+    "time": 1.295,
+    "pose": 5.73,
+    "det": "7/7",
+    "sha": "4613ff7e8f9a067840e7d4c14a315a741f2bf13de08f2ee1cf04bb2a30cb9c82",
+    "name": "B_blue/020000"
+  },
+  "C_red": {
+    "task": "Put medicine bottle C into the red basket",
+    "speed": 0.16,
+    "train": 41,
+    "time": 0.767,
+    "pose": 2.31,
+    "det": "7/7",
+    "sha": "75bd9ce504ae298d6923ffd0b11858553fffffca0f849d2b8bfddbd88e4495ed",
+    "name": "C_red/020000"
+  },
+  "C_green": {
+    "task": "Put medicine bottle C into the green basket",
+    "speed": 0.4,
+    "train": 37,
+    "time": 0.781,
+    "pose": 4.42,
+    "det": "7/7",
+    "sha": "07aa82f36da36f84a7fa5668de66b71b6f1d3d21afda754c6f566be0b5c7b13c",
+    "name": "C_green/020000"
+  },
+  "C_blue": {
+    "task": "Put medicine bottle C into the blue basket",
+    "speed": 0.4,
+    "train": 41,
+    "time": 1.114,
+    "pose": 7.77,
+    "det": "7/7",
+    "sha": "c881e292792a36a4a996857e5daa52d75ec0908ee5e3c6aff01ed160283ff744",
+    "name": "C_blue/020000"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "row": {
+    "event": "loop_timing",
+    "time_s": 168.75462698703632,
+    "monotonic_s": 778785.501754275,
+    "loop_start_monotonic_s": 778785.265054682,
+    "unix": 1795763776.2827227,
+    "loop_start_s": 168.51792739401571,
+    "loop_period_ms": 20.076862070709467,
+    "loop_elapsed_ms": 236.69959302060306,
+    "cadence_wait_ms": 0.01712096855044365,
+    "loop_work_ms": 236.68247205205262,
+    "read_ms": 4.128444939851761,
+    "write_ms": 0.05139398854225874,
+    "camera_ms": 0.022400985471904278,
+    "recorder_enqueue_ms": 1.8517359858378768,
+    "preview_enqueue_ms": 0.01990492455661297,
+    "inference_blocking_ms": 0.0,
+    "inference_ms": null,
+    "action_index": 2022.2023204090074,
+    "selected_action_index": 2022.2023204090074,
+    "action_starved": false,
+    "inference_pending": true,
+    "camera_missing": false,
+    "failed": false,
+    "other_work_ms": 230.6085912277922,
+    "sections_monotonic_s": [
+      [
+        "serial_read",
+        778785.265077339,
+        778785.269205784
+      ],
+      [
+        "camera",
+        778785.269220248,
+        778785.269242649
+      ],
+      [
+        "recorder_enqueue",
+        778785.269246489,
+        778785.270400188
+      ],
+      [
+        "interpolation",
+        778785.270460445,
+        778785.270473758
+      ],
+      [
+        "filter",
+        778785.270481246,
+        778785.270501631
+      ],
+      [
+        "cadence_wait",
+        778785.500266678,
+        778785.500283799
+      ],
+      [
+        "serial_write",
+        778785.500295287,
+        778785.500346681
+      ],
+      [
+        "recorder_enqueue",
+        778785.501014829,
+        778785.501712866
+      ],
+      [
+        "preview_enqueue",
+        778785.501725762,
+        778785.501745667
+      ]
+    ]
+  },
+  "post_filter_gap_ms": 229.76504708640277,
+  "enqueues_overlapping_gap": []
+}
