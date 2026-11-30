@@ -1,0 +1,12 @@
+{
+  "fixture": "mutable snapshot, ordered lossless close, enqueue spans, physical write unchanged, exception propagation, pending sampling timestamps, synchronous fallback: PASS\nWire TX/RX content, normal and anomalous temperature diagnostic snapshot, 20ms write and 200ms guard verified\n",
+  "regression": {
+    "0": "23 tests in 6.040s\n\nOK\n",
+    "1": "23 tests in 6.105s\n\nOK\n"
+  },
+  "lowpass_virtual_goals": {
+    "original": "WIRE_HASH 49698a8e4b757bffae897aadd7cad51a57bf9aa3b45d685b148d1f1ec6f3d1a5 2999",
+    "disabled": "WIRE_HASH 49698a8e4b757bffae897aadd7cad51a57bf9aa3b45d685b148d1f1ec6f3d1a5 2999",
+    "enabled": "WIRE_HASH 49698a8e4b757bffae897aadd7cad51a57bf9aa3b45d685b148d1f1ec6f3d1a5 2999"
+  }
+}

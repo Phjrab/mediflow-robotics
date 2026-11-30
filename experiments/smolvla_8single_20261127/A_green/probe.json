@@ -1,0 +1,28 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "loss": 0.5350551605224609,
+      "lr": 2.998500749625155e-07,
+      "grad_norm": 10.822774887084961,
+      "seconds": 7.249434800120071,
+      "allocated_bytes": 2127247360,
+      "reserved_bytes": 2220883968
+    },
+    {
+      "step": 2,
+      "loss": 0.6180660128593445,
+      "lr": 4.4977511244378433e-07,
+      "grad_norm": 20.492918014526367,
+      "seconds": 0.2998069997411221,
+      "allocated_bytes": 2556401152,
+      "reserved_bytes": 2631925760
+    }
+  ],
+  "batch_size": 4,
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "gpu_bytes": 12884377600,
+  "model_steps": 20000,
+  "estimated_train_seconds": 5996.1399948224425,
+  "includes_validation_and_checkpointing": false
+}

@@ -1,0 +1,23 @@
+{
+  "step": 20000,
+  "target": 20000,
+  "state": "completed",
+  "updated_kst": "2026-11-27T01:59:44+09:00",
+  "started_kst": "2026-11-26T21:49:20+09:00",
+  "validated_step": 20000,
+  "latest_validation": {
+    "val_loss": 0.13683759018633077,
+    "episodes": 63,
+    "frames": 27807,
+    "shoulder_pan_mae_deg": 1.3682286596194901,
+    "shoulder_lift_mae_deg": 3.540058374440543,
+    "elbow_flex_mae_deg": 4.5041370121940005,
+    "wrist_flex_mae_deg": 2.976989080450675,
+    "wrist_roll_mae_deg": 0.924004971460711,
+    "gripper_mae_points": 3.137228955719066,
+    "A_retention_arm_mae_deg": 2.258499169211666,
+    "A_retention_gripper_mae": 2.7961984532583393,
+    "BC_unseen_arm_mae_deg": 2.8841132528670164,
+    "BC_unseen_gripper_mae": 3.3240601388650983
+  }
+}

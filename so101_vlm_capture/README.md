@@ -126,10 +126,10 @@ python -m pytest -q
 
 ## 학습용 컴퓨터로 안전하게 복사
 
-먼저 촬영을 종료하고 학습용 컴퓨터에서 아래처럼 새 목적지 폴더로 복사합니다. `rsync`는 부분 전송을 이어갈 수 있고 기존 대상 파일을 임의로 삭제하지 않습니다.
+촬영을 종료하고 학습용 컴퓨터에서 CAPTURE_HOST에 촬영 PC의 SSH 별칭을 설정한 뒤 아래처럼 새 목적지 폴더로 복사합니다. `rsync`는 부분 전송을 이어갈 수 있고 기존 대상 파일을 임의로 삭제하지 않습니다.
 
 ```bash
-rsync -av --progress jetson-user@127.0.0.1:/path/to/so101_vlm_capture/data/pilot/ ./so101_pilot_copy/
+rsync -av --progress "${CAPTURE_HOST}":/path/to/so101_vlm_capture/data/pilot/ ./so101_pilot_copy/
 ```
 
 복사 전후 파일 목록/체크섬을 비교합니다.

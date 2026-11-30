@@ -1,0 +1,20 @@
+[
+  {
+    "source": "B_blue_20261127_142027/summary.json",
+    "status": "HOLD",
+    "reason": "정상 응답 없이200ms 경과",
+    "steps": 2,
+    "elapsed_s": 0.58300683402922,
+    "speed": 0.5,
+    "hold_status": "HOLD_CONFIRMED"
+  },
+  {
+    "source": "B_blue_20261127_142550/summary.json",
+    "status": "HOLD",
+    "reason": "Write timeout",
+    "steps": 254,
+    "elapsed_s": 6.023736182018183,
+    "speed": 0.5,
+    "hold_status": "HOLD_NOT_CONFIRMED"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "off",
+    "status": "RUN_COMPLETE",
+    "passed": true,
+    "steps": 2999,
+    "physical_motor_writes": 0,
+    "chunk_wait_s": {
+      "max": 0,
+      "sum": 0
+    },
+    "model_chunks": 27,
+    "reason": null,
+    "speed": 0.4
+  },
+  {
+    "mode": "lowpass",
+    "status": "RUN_COMPLETE",
+    "passed": true,
+    "steps": 2999,
+    "physical_motor_writes": 0,
+    "chunk_wait_s": {
+      "max": 0,
+      "sum": 0
+    },
+    "model_chunks": 27,
+    "reason": null,
+    "speed": 0.4
+  },
+  {
+    "mode": "slew",
+    "status": "RUN_COMPLETE",
+    "passed": true,
+    "steps": 2999,
+    "physical_motor_writes": 0,
+    "chunk_wait_s": {
+      "max": 0,
+      "sum": 0
+    },
+    "model_chunks": 27,
+    "reason": null,
+    "speed": 0.4
+  },
+  {
+    "mode": "boundary",
+    "status": "RUN_COMPLETE",
+    "passed": true,
+    "steps": 2999,
+    "physical_motor_writes": 0,
+    "chunk_wait_s": {
+      "max": 0,
+      "sum": 0
+    },
+    "model_chunks": 27,
+    "reason": null,
+    "speed": 0.4
+  }
+]

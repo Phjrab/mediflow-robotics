@@ -1,0 +1,130 @@
+[
+  {
+    "case": "B_red",
+    "run": "20261127_170732",
+    "event": 13,
+    "frame": 18.621,
+    "pad_edges": [
+      221,
+      484
+    ],
+    "marker": 8,
+    "dx_px": -20.61,
+    "mm_if_30": -4.45,
+    "equivalent_cmd_ticks": -17.7,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 6
+  },
+  {
+    "case": "B_red",
+    "run": "20261127_170732",
+    "event": 16,
+    "frame": 22.832,
+    "pad_edges": [
+      225,
+      482
+    ],
+    "marker": 8,
+    "dx_px": 48.11,
+    "mm_if_30": 13.23,
+    "equivalent_cmd_ticks": 52.7,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 6
+  },
+  {
+    "case": "B_red",
+    "run": "20261127_170732",
+    "event": 21,
+    "frame": 30.22,
+    "pad_edges": [
+      224,
+      484
+    ],
+    "marker": 8,
+    "dx_px": -62.53,
+    "mm_if_30": -14.47,
+    "equivalent_cmd_ticks": -57.6,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 6
+  },
+  {
+    "case": "C_red",
+    "run": "20261127_174236",
+    "event": 1,
+    "frame": 9.123,
+    "pad_edges": [
+      222,
+      490
+    ],
+    "marker": 7,
+    "dx_px": 0.19,
+    "mm_if_30": 0.04,
+    "equivalent_cmd_ticks": 0.1,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 0
+  },
+  {
+    "case": "C_red",
+    "run": "20261127_174236",
+    "event": 3,
+    "frame": 11.317,
+    "pad_edges": [
+      199,
+      494
+    ],
+    "marker": 7,
+    "dx_px": 29.63,
+    "mm_if_30": 5.68,
+    "equivalent_cmd_ticks": 22.6,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 0
+  },
+  {
+    "case": "C_blue",
+    "run": "20261127_175948",
+    "event": 6,
+    "frame": 16.214,
+    "pad_edges": [
+      208,
+      491
+    ],
+    "marker": 7,
+    "dx_px": -20.65,
+    "mm_if_30": -3.87,
+    "equivalent_cmd_ticks": -15.4,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 3.97
+  },
+  {
+    "case": "C_blue",
+    "run": "20261127_175948",
+    "event": 7,
+    "frame": 18.917,
+    "pad_edges": [
+      177,
+      488
+    ],
+    "marker": 7,
+    "dx_px": 33.52,
+    "mm_if_30": 6.06,
+    "equivalent_cmd_ticks": 24.1,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 0
+  },
+  {
+    "case": "B_blue",
+    "run": "20261127_165254",
+    "event": 10,
+    "frame": 21.331,
+    "pad_edges": [
+      219,
+      487
+    ],
+    "marker": 8,
+    "dx_px": 15,
+    "mm_if_30": 3.46,
+    "equivalent_cmd_ticks": 13.8,
+    "offset_ticks": 0,
+    "preceding_1s_peak_ticks": 0
+  }
+]

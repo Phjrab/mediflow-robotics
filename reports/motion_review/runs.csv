@@ -1,0 +1,4 @@
+run,speed,seconds,steps,chunks,boundaries,gaps_over_100ms,feedback_gaps_over_100ms,flags
+20261127_152859,0.5,57.49604189302772,2538,38,37,1,1,
+20261120_165034,0.4,154.94678145000944,6834,70,69,0,0,"{'run_label': 'VLA', 'assist_grasp': False, 'vel_limit': None, 'close_median': [], 'limit_per_s': [], 'reject_stale_home': True, 'precollect': True, 'smooth_reversals': True}"
+20261120_164554,0.4,120.55165186701925,5300,55,54,0,0,"{'run_label': 'VLA', 'assist_grasp': False, 'vel_limit': None, 'close_median': [], 'limit_per_s': [], 'reject_stale_home': True, 'precollect': True, 'smooth_reversals': True}"

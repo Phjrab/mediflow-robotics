@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MediFlow · 약통 분류</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f4f3;color:#183832;font:15px/1.45 "Malgun Gothic",sans-serif}button,input{font:inherit}button{cursor:pointer;color:inherit}button:disabled{cursor:default;opacity:.5}button:focus-visible,input:focus-visible{outline:3px solid #1389ae;outline-offset:3px}
+header,.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{position:sticky;top:0;z-index:2;background:#143e37;color:white;padding:12px clamp(15px,3vw,48px)}h1,h2,p,figure{margin:0}h1{font-size:22px}h1 small{font-size:14px;font-weight:400;color:#d5e4dd;margin-left:10px}h2{font-size:20px}button{border-radius:8px;border:1px solid #bacbc3;background:white}.stop{color:white;background:#ba352d;border-color:#f8aba3;font-weight:800;padding:8px 22px}
+main{max-width:1740px;margin:auto;display:grid;grid-template-columns:minmax(260px,.33fr) minmax(0,1fr);gap:16px;padding:20px clamp(12px,2vw,34px);align-items:start}article{min-width:0;background:white;border:1px solid #d6e0dc;border-radius:14px;padding:clamp(12px,1.4vw,22px)}.mode{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:13px}.mode input{accent-color:#ab322a;width:17px;height:17px}.grid{display:grid;grid-template-columns:17px repeat(3,minmax(0,1fr));gap:8px;margin:20px 0 12px}.label,.letter{text-align:center;align-self:center;font-weight:700}.label{font-size:13px}.tile{min-height:56px;display:grid;place-content:center;gap:2px;text-align:center;font-size:16px;font-weight:bold;background:var(--pale);color:var(--ink);border:1px solid var(--line)}.red{--ink:#8b332d;--pale:#fae8e5;--line:#e6b4ad}.green{--ink:#275f47;--pale:#e2f1e8;--line:#a8cdb7}.blue{--ink:#295e8f;--pale:#e4eef9;--line:#acc8e3}.tile:hover:enabled{border-color:var(--ink)}.tile small{font-size:10px}.mode-note,#source,.stat{color:#536b64;font-size:12px}.mode-note{margin-top:10px}#message,#checkmsg{color:#944025;white-space:pre-line;overflow-wrap:anywhere}#message:empty,#result:empty{display:none}#message,#result{margin-top:12px}#result{font-size:13px;border-top:1px solid #e0e8e3;padding-top:10px;overflow-wrap:anywhere}.info{margin:8px 0 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}.cams{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:8px}.cam{border:0;border-radius:8px;background:#162a27;color:#cadcd6;position:relative;overflow:hidden;display:grid;place-items:center;padding:0;min-width:0;min-height:0;aspect-ratio:4/3}.cam.focus{grid-column:1;grid-row:1/3;align-self:stretch;aspect-ratio:auto}.cam:not(.focus){grid-column:2}.cam img,.cam .empty{grid-area:1/1}.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#162a27}.cam img:not([src]){display:none}.cam .name{position:absolute;bottom:7px;left:7px;background:#142e29df;color:white;border-radius:4px;padding:2px 8px;font-size:12px}
+dialog{border:1px solid #b6c8bf;border-radius:12px;padding:20px;max-width:min(460px,94vw);color:inherit}dialog::backdrop{background:#10221e88}dialog p{margin:10px 0;white-space:pre-line;overflow-wrap:anywhere}dialog label{display:block;margin:16px 0}dialog button{padding:7px 14px}#metrics{font-size:13px;color:#536b64}#go{background:#205d4a;color:white} @media(max-width:800px){main{grid-template-columns:1fr}.tile{min-height:40px}.grid{margin:10px 0 3px}.info{margin:5px 0 10px}}@media(max-width:480px){h1 small{display:none}.row{gap:6px}.stop{padding:7px 14px}.cams{gap:4px}.cam .name{font-size:10px;bottom:3px;left:3px}}
+</style></head><body>
+<header><h1>MediFlow <small>약통 분류</small></h1><div class="row"><span id="phase">연결 중</span><button id="stop" class="stop">■ STOP</button></div></header>
+<main><article><div class="bar"><h2>조합 선택</h2><label class="mode"><input id="live" type="checkbox">실물 운전</label></div><div id="grid" class="grid" aria-label="약통과 바구니"></div><p id="message" role="status"></p><p id="result" role="status"></p></article>
+<article><div class="bar"><h2>실물 영상</h2><span id="source"></span></div><div class="info"><b id="active"></b><span id="elapsed" class="stat"></span><span id="step" class="stat"></span></div><div id="cams" class="cams"></div></article></main>
+<dialog id="dlg"><h2 id="title"></h2><p id="detail"></p><p id="metrics"></p><p id="checkmsg"></p><label><input type="checkbox" id="confirm"> 약통 배치 완료·손 뺌</label><div class="bar"><button id="dialogstop" class="stop">■ STOP</button><button id="cancel">취소</button><button id="go" disabled>실행</button></div></dialog>
+<script>
+const $=id=>document.getElementById(id), colors={red:'빨강',green:'초록',blue:'파랑'}, roles={end_effector:'손목',ceiling_vertical:'천장 수직',ceiling_oblique:'천장 사선'};
+const label=k=>k.split('_')[0]+' → '+colors[k.split('_')[1]], text=(id,v)=>$(id).textContent=v;
+let cases={}, locked=false, selected=null, ticket=null, version=0, lastImage='', rendered='', sending=false;
+async function api(path,body){let opts=body?{method:'POST',headers:{'Content-Type':'application/json','X-Dashboard-Token':'__TOKEN__'},body:JSON.stringify(body)}:{};let r=await fetch(path,opts),data=await r.json();if(!r.ok)throw Error(data.error||'연결 오류');return data}
+function newEl(tag,str,cls){let n=document.createElement(tag);n.textContent=str;if(cls)n.className=cls;return n}
+
+function metrics(k){
+ const v=cases[k], train=k==='B_red'?'학습 20회로 적음':k==='A_blue'?'학습 137회 · 학습 데이터 재현':'학습 '+v.train+'회';
+ return train+' · '+(v.time==null?'닫힘 평가 기록 없음':'닫힘 오차 '+v.time.toFixed(3)+'초 · '+v.pose.toFixed(2)+'° ('+v.det+')');
+}
+function tiles(checks){
+ const sig=JSON.stringify([checks,locked]);if(sig===rendered)return;rendered=sig;
+ const grid=$('grid');grid.replaceChildren(newEl('span',''));
+ for(const value of Object.values(colors))grid.append(newEl('span',value,'label'));
+ for(const med of 'ABC'){
+  grid.append(newEl('span',med,'letter'));
+  for(const [color,name] of Object.entries(colors)){
+   const k=med+'_'+color,b=newEl('button',med+' · '+name,'tile '+color);
+   b.id=k;b.disabled=locked||checks[k]!=='확인';b.setAttribute('aria-label','약통 '+med+' → '+name+' 바구니');
+   if(checks[k]!=='확인')b.append(newEl('small',checks[k]||'확인 중'));
+   b.onclick=()=>choose(k);grid.append(b);
+  }
+ }
+}
+function focusCamera(k){
+ for(const btn of $('cams').children){
+  const focus=btn.dataset.role===k;btn.classList.toggle('focus',focus);btn.setAttribute('aria-pressed',String(focus));
+ }
+}
+for(const [k,title] of Object.entries(roles)){
+ const btn=newEl('button','','cam'),image=newEl('img','');
+ btn.dataset.role=k;btn.setAttribute('aria-label',title+' 영상 크게 보기');btn.onclick=()=>focusCamera(k);
+ image.id=k;image.alt=title;btn.append(newEl('span','영상 대기','empty'),image,newEl('span',title,'name'));$('cams').append(btn);
+}
+focusCamera('ceiling_oblique');
+async function choose(k){let ver=++version;selected={case:k,mode:$('live').checked?'live':'dry'};ticket=null;$('confirm').checked=false;$('go').disabled=true;text('title',label(k)+' · '+(selected.mode==='dry'?'저장 영상':'실물 운전'));text('metrics',metrics(k));text('detail',cases[k].name+' · '+cases[k].speed+'배속\n'+cases[k].task+'\nSHA-256 '+cases[k].sha);text('checkmsg','사전점검 중…');$('dlg').showModal();try{let d=await api('/check',selected);if(ver!==version)return;ticket=d.token;setTimeout(()=>{if(ver===version&&ticket){ticket=null;$('go').disabled=true;text('checkmsg','점검 유효 시간이 지났습니다. 취소 후 조합을 다시 선택하세요.')}},45000);text('checkmsg',selected.mode==='dry'?'B → 파랑 저장 영상 3대 확인 · 모의 팔 사용':'리더·팔로워, PING 6/6, 홈·온도·카메라 점검 통과');$('go').disabled=!$('confirm').checked}catch(e){if(ver===version)text('checkmsg',e.message)}}
+$('confirm').onchange=()=>$('go').disabled=!ticket||!$('confirm').checked||sending;$('cancel').onclick=()=>$('dlg').close();$('dlg').onclose=()=>{version++;ticket=null};
+$('go').onclick=async()=>{if(sending)return;sending=true;$('go').disabled=true;try{await api('/start',{...selected,token:ticket,confirmed:$('confirm').checked});$('dlg').close();await poll()}catch(e){ticket=null;text('checkmsg',e.message)}finally{sending=false}};
+async function stop(){try{let r=await api('/stop',{});text('message',r.message);if($('dlg').open)$('dlg').close()}catch(e){text('message',e.message)}}
+$('stop').onclick=stop;$('dialogstop').onclick=stop;
+async function poll(){let d=await api('/state');cases=d.cases;let s=d.state;locked=s.busy;$('live').disabled=locked;tiles(d.checks);text('phase',s.busy?'실행 중':s.done?.ended?'실행 종료':'대기');let mon=s.monitor||{};text('active',s.case?label(s.case):'');
+text('source',!s.case?'영상 대기':(s.mode==='dry'?'저장 영상':'실물 카메라')+(s.done?.ended?' · 마지막 화면':''));
+text('elapsed',s.elapsed!=null?s.elapsed+'초':'');text('step',s.steps!=null?s.steps+' 스텝':'');
+text('result',s.job?[(s.status||mon.phase||'시작 중'),s.done?.ended?'종료 HOLD '+(s.hold==='HOLD_CONFIRMED'?'HOLD_CONFIRMED':'NOT_CONFIRMED'+(s.hold?' ('+s.hold+')':'')):'',s.done?.ended?'종료 토크 '+(s.torque_end||'별도 확인 없음'):'','집기 이벤트 '+(s.grasps??'—')+'회',s.reason||''].filter(Boolean).join(' · '):'');let key=[s.job,mon.capture].join('/');if(key!==lastImage){lastImage=key;let o=await api('/images');for(let k in roles){if(o.images?.[k])$(k).src='data:image/jpeg;base64,'+o.images[k];else $(k).removeAttribute('src')}}}
+(async function loop(){try{await poll()}catch(e){text('phase','연결 끊김');locked=true;for(let n of document.querySelectorAll('.tile'))n.disabled=true;rendered='';$('go').disabled=true;ticket=null}setTimeout(loop,850)})();
+</script></body></html>
