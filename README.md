@@ -1,31 +1,41 @@
 # MediFlow SO-ARM101 자율 약통 분류 프로젝트
 
-기존 저장소 소개: SO-101 robot control, ROS 2 integration, and safe mock medication logistics.
+세 대의 카메라와 SO-ARM101 로봇팔로 약통 A/B/C를 인식해 지정된 바구니로 옮기는 자율설계 프로젝트입니다. 이미지 상태 판정에는 Qwen3-VL 계열 VLM을, 시연 동작 학습에는 LeRobot ACT 정책을 사용했습니다.
 
-3대의 카메라와 SO-ARM101 로봇팔을 이용해 약통 A/B/C를 인식하고 지정된 바구니로 옮기는 자율설계 프로젝트입니다. 이미지 기반 상태 판단에는 Qwen3-VL 계열 VLM을, 시연 동작 학습에는 LeRobot ACT 정책을 사용했습니다.
+## `main`에 기록된 SmolVLA 상태 · 2026-11-04
 
-## 2026-11-04 SmolVLA 진행 상황
+약통 A의 빨강·초록·파랑 바구니 시연 **137회, 63,551프레임**으로 SmolVLA를 **20,000스텝** 학습한 기록과 Windows 모델 해시가 있습니다. [학습 결과와 데이터 구성](docs/smolvla/TRAINING_SUMMARY_20261104.md)
 
-약통 A의 빨강·초록·파랑 **137회 / 63,551프레임, 20,000-step 학습 완료** 기록과 Windows 모델 해시를 확인했습니다. 운영자가 실행한 Jetson v4 dry-run은 **행동 계산 1회, 모터 목표 전송 0회**로 통과했습니다. 현재는 **첫 live 시험 준비 중**이며 실제 투입 성공은 아직 확인하지 않았습니다.
+운영자가 Jetson에서 실행한 v4 dry-run은 행동을 한 번 계산했고 모터 목표 전송은 0회였습니다. 이날 기록은 첫 실물 시험을 준비하는 단계까지이며, 바구니 투입 성공률은 미측정입니다. 11월의 실행 도구는 현장 사본으로 관리됐습니다. [상태 요약](PROJECT_STATUS.md) · [당시 진행 상황](docs/smolvla/CURRENT_STATUS.md)
 
-- [지금 진행하는 일과 다음 순서](docs/smolvla/CURRENT_STATUS.md)
-- [안 됐던 일·원인·해결·남은 문제](docs/smolvla/TROUBLESHOOTING_20261104.md)
-- [학습 구성·제외 13회·모델 식별](docs/smolvla/TRAINING_SUMMARY_20261104.md)
-- [누적 작업 일지](docs/smolvla/WORK_LOG.md) · [앞으로의 기록 갱신 규칙](docs/smolvla/UPDATE_POLICY.md)
+- [문제·원인·해결 기록](docs/smolvla/TROUBLESHOOTING_20261104.md)
+- [누적 작업 일지](docs/smolvla/WORK_LOG.md) · [기록 갱신 규칙](docs/smolvla/UPDATE_POLICY.md)
 
-아래 ACT/VLM 내용은 10월의 보존 기록입니다. 이번 갱신은 진행 문서이며 원본 영상·모델·보정 원본·현장 로그를 함께 업로드한 것은 아닙니다.
+## 저장된 VLM 예측 재평가
 
-## 과거 ACT/VLM 상태 — 2026-10-07
+Python 3.11 이상과 `venv`가 필요합니다. 저장소 루트의 Bash 셸에서 다음 명령을 실행합니다. 최초 설치에는 패키지를 내려받을 수 있는 환경이 필요합니다.
 
-- 카메라 3대: 천장 수직, 천장 사선, 엔드이펙터 시점 구성
-- VLM: 자세·파지 부위 판단용 이중 어댑터까지 오프라인 평가 완료
-- ACT: A/B/C별 60회 시연으로 10,000 STEP 정책 학습 완료
-- ACT-A v2: 60 에피소드, 32,597프레임으로 100,000 STEP 학습 완료
-- ACT-A v3 trim05: 60회/27,564프레임 대기 구간 축소 데이터 검증, 100K 모델 확인·등록
-- W&B: 모델별 학습 loss와 처리 속도 기록
-- 실로봇 평가: ACT-C가 떨림과 접근 실패를 보여 원인 진단 및 안전 제한을 적용함
-- 안전 원칙: 학습 loss가 낮더라도 실제 성공으로 간주하지 않으며, 감독 없는 로봇 동작은 허용하지 않음
-- 2026-10-07 현재: 접근·파지는 관찰했지만 안정적인 바구니 투입은 미달성. 종료 토크 및 텔레옵 절대 자세 추종 수정은 배포했으며 실제 검증은 남아 있음
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install './vlm_training[test]'
+python -m pytest -q vlm_training/tests
+mediflow-evaluate --task action \
+  --manifest dataset_v3/test.jsonl \
+  --predictions dataset_v3/predictions-dual-v1-test.jsonl \
+  --output evaluation-local.json
+cmp evaluation-local.json dataset_v3/evaluation-dual-v1-test.json
+```
+
+macOS arm64와 Python 3.13.2에서 테스트 34개가 통과했습니다. 평가기는 저장된 예측 111건을 채점하며 GPU·모델 가중치·카메라 없이 실행됩니다. 위 `cmp`는 두 JSON이 일치하면 출력 없이 종료합니다. [평가 기준 파일](dataset_v3/evaluation-dual-v1-test.json) · [지원 버전과 명령 목록](vlm_training/pyproject.toml)
+
+현장 촬영의 검증 환경은 Jetson, 카메라 3대와 카메라 접근 권한이 있는 Linux 계정입니다. 이번 재검증에서는 현장 장비를 구동하지 않았습니다. [촬영 도구와 장치 점검 절차](so101_vlm_capture/README.md)
+
+## 과거 ACT/VLM 상태 · 2026-10-07
+
+- 천장 수직·천장 사선·엔드이펙터 시점으로 촬영하고, VLM 이중 어댑터의 자세·파지 부위 예측을 오프라인에서 평가했습니다.
+- ACT는 약통별 시연 60회로 A/B/C 정책을 학습했습니다. A-v3 trim05는 60회 시연의 대기 구간을 줄여 27,564프레임을 사용했고, 100,000스텝 체크포인트를 확인했습니다. [A/B/C 학습 기록](docs/weekly/current/week08.md) · [A-v3 데이터 검증](outputs/offline_act_a_v3_trim05_20261006/STATUS.md) · [체크포인트 확인 기록](docs/weekly/current/week09/02_dataset_and_training.md)
+- ACT-C에서는 떨림과 접근 실패가 관찰됐습니다. 10월 7일 기록에서 접근·파지는 관찰됐고 안정적인 바구니 투입은 미달성이었습니다. 종료 토크 및 텔레옵 자세 추종 수정은 당시 실물 검증 전이었습니다. [실물 시험 기록](docs/weekly/current/week09/03_physical_trials.md) · [제어 변경 기록](docs/weekly/current/week09/04_control_and_teleop.md)
 
 ## 주차별 진행 기록
 
@@ -41,7 +51,7 @@
 | [8주차](docs/weekly/current/week08.md) | 2026-09-28 ~ 10-04 | ACT A/B/C·Jetson 배포·A-v2 100K |
 | [9주차](docs/weekly/current/week09/README.md) | 2026-10-05 ~ 10-11 | ArUco·A-v3·실패 진단·종료/텔레옵 수정 |
 
-최신 주차 기준은 [주차별 목차](docs/weekly/current/README.md)입니다. 이번 주를9주차로 맞추되 실험 날짜는 보존했습니다. 1~5주차는 실제 수행일이 확인되지 않은 기획 재구성입니다. 기존10월3일 기준 문서는 이전 정리본으로 보존합니다. 최신9주차는 다음 다섯 부분으로 분류했습니다.
+표는 [10월 주차별 목차](docs/weekly/current/README.md)의 1~9주차 기록입니다. 1~5주차는 실제 수행일을 확정할 수 없어 당시 기획을 재구성했습니다. 9주차 상세 기록은 다음과 같습니다.
 
 1. [ArUco·OpenClaw·작업공간](docs/weekly/current/week09/01_vision_and_coordinates.md)
 2. [대기 구간 축소·A-v3 학습](docs/weekly/current/week09/02_dataset_and_training.md)
@@ -51,40 +61,31 @@
 
 ## 주요 정량 결과
 
-| 항목 | 결과 |
-|---|---:|
-| 초기 원본 데이터 무결성 검증 | 1,226장 / 1,226 레코드 정상 |
-| 최종 VLM 이중 어댑터 테스트 | 자세 84.7%, 파지 부위 81.1%, 동시 일치 68.5% |
-| ACT A/B/C 10K 최종 loss | A 0.211 / B 0.232 / C 0.209 |
-| ACT-A v2 데이터 | 60 에피소드 / 32,597 프레임 / 3카메라 |
-| ACT-A v2 100K 최종 loss | 0.0514 |
-| ACT-A v2 학습 시간 | 12시간 00분 47초 |
+| 항목 | 기록된 결과 | 근거 |
+|---|---|---|
+| 초기 원본 무결성 | 이미지 1,226장과 레코드 1,226개 일치 | [7주차 검증 기록](docs/weekly/current/week07.md) |
+| VLM 이중 어댑터 오프라인 테스트 | 111건 중 자세 94건(84.7%), 파지 부위 90건(81.1%), 두 필드 동시 일치 76건(68.5%) | [테스트 결과 JSON](dataset_v3/evaluation-dual-v1-test.json) |
+| ACT A/B/C 10,000스텝 최종 loss | A 0.211, B 0.232, C 0.209 | [학습 지표 CSV](outputs/training_reports/act_abc_20260929/act_abc_training_metrics.csv) |
+| ACT-A v2 학습 | 60회, 32,597프레임, 카메라 3대. 100,000스텝 최종 loss 0.0514, 학습 시간 12시간 00분 47초 | [학습 결과 보고서](outputs/training_reports/act_a_v2_100k_20261003/REPORT.md) · [학습 곡선 CSV](outputs/training_reports/act_a_v2_100k_20261003/act_a_v2_100k_training_metrics.csv) |
 
 ## 저장소 구성
 
-현재 GitHub 저장소와 로컬/LAN 사이트 주소는 [접속 주소 안내](docs/SITES_AND_REPOSITORIES.md)를 확인하세요. 외부에서 누구나 접속하는 공개 웹사이트는 배포하지 않았습니다.
+- [so101_vlm_capture/](so101_vlm_capture/) — Jetson 촬영·라벨 저장 웹 도구
+- [vlm_training/](vlm_training/) — VLM 데이터 준비, QLoRA 학습과 평가
+- [lerobot_training/](lerobot_training/) — ACT 학습·평가 및 Jetson 배포 보조 도구
+- [openclaw_aruco/](openclaw_aruco/) — ArUco 표식과 작업공간 좌표 분석
+- [dataset_v2/](dataset_v2/) · [dataset_v3/](dataset_v3/) — 메타데이터, 데이터 분할, 예측 및 평가 결과
+- [outputs/](outputs/) — 실험 보고서와 오프라인 진단 결과
+- [docs/weekly/](docs/weekly/) — 주차별 진행 기록
 
-- `so101_vlm_capture/`: 데이터 촬영·저장·검증 웹 도구
-- `vlm_training/`: VLM 데이터 준비, QLoRA 학습, 평가, 안전 추론
-- `lerobot_training/`: ACT 학습·평가·Jetson 배포 보조 도구
-- `dataset_v2/`, `dataset_v3/`: 데이터 메타데이터, 분할, 평가 결과
-- `outputs/`: 실험 보고서, 그래프, 카메라 및 오프라인 진단 결과
-- `docs/weekly/`: 자율설계 주차별 진행 기록
+## 공개 자료
 
-## 대용량 파일 정책
+Git에는 코드·설정·데이터 목록·평가 결과·그림을 보관합니다. 원본 촬영 자료와 ACT/VLM 모델은 2026-10-07 공개 GitHub Release에서 별도로 제공합니다. 자료·모델 묶음 15개와 목록 파일 1개가 있으며, 묶음별 크기와 SHA-256은 저장소에서도 확인할 수 있습니다. [자료 다운로드 안내](docs/RELEASE_ASSETS.md) · [파일 목록과 SHA-256](outputs/GITHUB_RELEASE_ASSETS_20261007.json) · [공개 보관 정책](docs/PUBLIC_REPOSITORY_POLICY.md)
 
-공개 코드와 기록의 범위·예시 경로는 [공개 보관 정책](docs/PUBLIC_REPOSITORY_POLICY.md)을, 완료/미완료 상태는 [최신 상태 요약](PROJECT_STATUS.md)을 확인하세요. 이 저장소는 원본 영상·모델을 포함한 전체 현장 백업이 아닙니다.
+## 브랜치 정책
 
-Git 이력에는 재현 가능한 코드·설정·평가 결과·그래프를 보관합니다. 추가 요청에 따라 원본 촬영 자료와 ACT/VLM 모델은 별도 GitHub Releases 다운로드 자료로 준비합니다. 가상환경, 인증정보, 전체 중간 체크포인트와 optimizer 상태는 공개하지 않습니다. 실제 업로드 여부와 파일 목록은 [자료 업로드 안내](docs/RELEASE_ASSETS.md)를 확인하세요. 현장 원본은 유지합니다.
-
-## W&B 학습 기록
-
-- [ACT-A v2 100K](https://wandb.ai/gyeyeongjo-chosun-university/mediflow-so101-act/runs/5c90n0rr)
-- [ACT-A 10K](https://wandb.ai/gyeyeongjo-chosun-university/mediflow-so101-act/runs/jcdrgxq2)
-- [ACT-B 10K](https://wandb.ai/gyeyeongjo-chosun-university/mediflow-so101-act/runs/pxg9ixpi)
-- [ACT-C 10K](https://wandb.ai/gyeyeongjo-chosun-university/mediflow-so101-act/runs/j4qkma86)
+기본 브랜치는 `main`입니다. 변경은 작업 브랜치에서 별도 PR로 검토한 뒤 병합합니다. 열린 PR이 있는 브랜치는 해당 PR에서 관리합니다.
 
 ## 주의
 
 이 저장소의 모델은 연구·교육용입니다. 실로봇 실행은 작업 공간 확인, 시작 자세 검증, 카메라 실시간성 확인, 물리적 전원 차단 준비와 사람의 명시적 승인 후에만 수행해야 합니다.
-
