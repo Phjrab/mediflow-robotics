@@ -234,3 +234,7 @@ Windows 보관본과 Jetson 배포 경로에서 가중치·설정·processor 7�
 현재 main에 추가한 것은 진행 문서와 갱신 지침이다. 로컬 작성 도구: `so101_first_action_test.py`(Jetson 운영자 사본명v4), `collect_home_so101.py`, `torque_so101.py`, `check_live_evidence.py`, `nov_preflight.sh`, `nov_policy_run.sh`, units JSON과 heredoc 설치 내용. 이 목록이 GitHub 실행 코드 업로드 완료를 뜻하지는 않는다.
 
 모델/원본 데이터/보정 원본/이미지/원문 장치 로그는 이번 문서 커밋에 포함하지 않았다. [공개 보관 정책](../PUBLIC_REPOSITORY_POLICY.md)을 따른다.
+
+## 2026-12-06 · 공개 정본과 병합 상태
+
+공개 정본으로 선택한 `docs/full-summary`의 PR #2는 ArUco 검증용 촬영 입력 두 개가 없어 병합 보류 상태다. 개발 이력 브랜치는 유지했고, 독립적으로 정리한 네 브랜치는 원래 커밋의 공개 태그로 보존했다. [브랜치별 상태와 검사 결과](../maintenance/branch-cleanup-20261205.md)
